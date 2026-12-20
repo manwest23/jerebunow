@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T19:56:56.867Z",
+  "updated": "2026-12-20T23:22:22.718Z",
   "source": "Air: DOE Malaysia APIMS (eqms.doe.gov.my). Forecast: MET Malaysia (api.data.gov.my)",
   "sample": false,
   "stations": [
@@ -9,11 +9,10 @@
       "state": "Perlis",
       "lat": 6.429928,
       "lon": 100.210937,
-      "api": 38,
+      "api": 39,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-21T03:00:00",
+      "readingTime": "2026-12-21T07:00:00",
       "history": [
-        31,
         28,
         28,
         34,
@@ -36,7 +35,8 @@
         39,
         40,
         39,
-        38
+        38,
+        39
       ],
       "forecastKey": "Kangar"
     },
@@ -48,9 +48,8 @@
       "lon": 99.858461,
       "api": 43,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-21T03:00:00",
+      "readingTime": "2026-12-21T07:00:00",
       "history": [
-        22,
         24,
         28,
         37,
@@ -73,6 +72,7 @@
         41,
         43,
         46,
+        43,
         43
       ],
       "forecastKey": "Langkawi"
@@ -85,9 +85,8 @@
       "lon": 100.346857,
       "api": 36,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-21T03:00:00",
+      "readingTime": "2026-12-21T07:00:00",
       "history": [
-        25,
         29,
         23,
         32,
@@ -110,6 +109,7 @@
         35,
         34,
         36,
+        36,
         36
       ],
       "forecastKey": "Kedah"
@@ -120,11 +120,10 @@
       "state": "Kedah",
       "lat": 5.629709,
       "lon": 100.46771,
-      "api": 53,
+      "api": 52,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-21T03:00:00",
+      "readingTime": "2026-12-21T07:00:00",
       "history": [
-        43,
         38,
         50,
         38,
@@ -147,7 +146,8 @@
         54,
         55,
         55,
-        53
+        53,
+        52
       ],
       "forecastKey": "Sungai Petani"
     },
@@ -157,11 +157,10 @@
       "state": "Kedah",
       "lat": 5.401634,
       "lon": 100.589653,
-      "api": 44,
+      "api": 45,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-21T03:00:00",
+      "readingTime": "2026-12-21T07:00:00",
       "history": [
-        34,
         33,
         37,
         30,
@@ -184,7 +183,8 @@
         28,
         37,
         42,
-        44
+        44,
+        45
       ],
       "forecastKey": "Kedah"
     },
@@ -194,11 +194,10 @@
       "state": "Pulau Pinang",
       "lat": 5.398419,
       "lon": 100.403976,
-      "api": 44,
+      "api": 41,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-21T03:00:00",
+      "readingTime": "2026-12-21T07:00:00",
       "history": [
-        36,
         52,
         47,
         37,
@@ -221,7 +220,8 @@
         53,
         53,
         52,
-        44
+        44,
+        41
       ],
       "forecastKey": "Pulau Pinang"
     },
@@ -233,9 +233,8 @@
       "lon": 100.443457,
       "api": 45,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-21T03:00:00",
+      "readingTime": "2026-12-21T07:00:00",
       "history": [
-        46,
         51,
         52,
         45,
@@ -258,6 +257,7 @@
         51,
         50,
         50,
+        45,
         45
       ],
       "forecastKey": "Pulau Pinang"
@@ -268,11 +268,10 @@
       "state": "Pulau Pinang",
       "lat": 5.356226,
       "lon": 100.30794,
-      "api": 49,
+      "api": 47,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-21T03:00:00",
+      "readingTime": "2026-12-21T07:00:00",
       "history": [
-        33,
         37,
         34,
         36,
@@ -295,7 +294,8 @@
         49,
         48,
         52,
-        49
+        49,
+        47
       ],
       "forecastKey": "Pulau Pinang"
     },
@@ -307,9 +307,8 @@
       "lon": 100.216642,
       "api": 38,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-21T03:00:00",
+      "readingTime": "2026-12-21T07:00:00",
       "history": [
-        39,
         25,
         25,
         31,
@@ -332,6 +331,7 @@
         33,
         32,
         41,
+        38,
         38
       ],
       "forecastKey": "Balik Pulau"
@@ -342,11 +342,10 @@
       "state": "Perak",
       "lat": 4.898865,
       "lon": 100.679133,
-      "api": 44,
+      "api": 45,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-21T03:00:00",
+      "readingTime": "2026-12-21T07:00:00",
       "history": [
-        29,
         44,
         36,
         35,
@@ -369,7 +368,8 @@
         30,
         33,
         41,
-        44
+        44,
+        45
       ],
       "forecastKey": "Taiping"
     },
@@ -379,11 +379,10 @@
       "state": "Perak",
       "lat": 4.629462,
       "lon": 101.116669,
-      "api": 38,
+      "api": 35,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-21T03:00:00",
+      "readingTime": "2026-12-21T07:00:00",
       "history": [
-        52,
         54,
         54,
         46,
@@ -406,7 +405,8 @@
         41,
         41,
         42,
-        38
+        38,
+        35
       ],
       "forecastKey": "Perak"
     },
@@ -418,9 +418,8 @@
       "lon": 101.080261,
       "api": 37,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-21T03:00:00",
+      "readingTime": "2026-12-21T07:00:00",
       "history": [
-        51,
         52,
         49,
         43,
@@ -443,6 +442,7 @@
         36,
         33,
         37,
+        37,
         37
       ],
       "forecastKey": "Perak"
@@ -453,11 +453,10 @@
       "state": "Perak",
       "lat": 4.200385,
       "lon": 100.663346,
-      "api": 32,
+      "api": 35,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-21T03:00:00",
+      "readingTime": "2026-12-21T07:00:00",
       "history": [
-        39,
         39,
         42,
         31,
@@ -480,7 +479,8 @@
         29,
         29,
         31,
-        32
+        32,
+        35
       ],
       "forecastKey": "Perak"
     },
@@ -492,9 +492,8 @@
       "lon": 101.524446,
       "api": 45,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-21T03:00:00",
+      "readingTime": "2026-12-21T07:00:00",
       "history": [
-        38,
         38,
         32,
         40,
@@ -517,6 +516,7 @@
         33,
         37,
         42,
+        45,
         45
       ],
       "forecastKey": "Perak"
@@ -527,11 +527,10 @@
       "state": "Kuala Lumpur",
       "lat": 3.212429,
       "lon": 101.682218,
-      "api": 38,
+      "api": 43,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-21T03:00:00",
+      "readingTime": "2026-12-21T07:00:00",
       "history": [
-        53,
         40,
         39,
         42,
@@ -554,7 +553,8 @@
         28,
         34,
         34,
-        38
+        38,
+        43
       ],
       "forecastKey": "WP Kuala Lumpur"
     },
@@ -566,9 +566,8 @@
       "lon": 101.717931,
       "api": 55,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-21T03:00:00",
+      "readingTime": "2026-12-21T07:00:00",
       "history": [
-        55,
         52,
         53,
         54,
@@ -591,6 +590,7 @@
         53,
         54,
         53,
+        55,
         55
       ],
       "forecastKey": "Cheras"
@@ -601,11 +601,10 @@
       "state": "Putrajaya",
       "lat": 2.915793,
       "lon": 101.690946,
-      "api": 46,
+      "api": 49,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-21T03:00:00",
+      "readingTime": "2026-12-21T07:00:00",
       "history": [
-        57,
         55,
         56,
         54,
@@ -628,7 +627,8 @@
         50,
         45,
         47,
-        46
+        46,
+        49
       ],
       "forecastKey": "Putrajaya"
     },
@@ -638,11 +638,10 @@
       "state": "Selangor",
       "lat": 3.321362,
       "lon": 101.256249,
-      "api": 51,
+      "api": 50,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-21T03:00:00",
+      "readingTime": "2026-12-21T07:00:00",
       "history": [
-        51,
         38,
         38,
         32,
@@ -665,7 +664,8 @@
         38,
         37,
         38,
-        51
+        51,
+        50
       ],
       "forecastKey": "Kuala Selangor"
     },
@@ -677,9 +677,8 @@
       "lon": 101.60868,
       "api": 56,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-21T03:00:00",
+      "readingTime": "2026-12-21T07:00:00",
       "history": [
-        57,
         54,
         52,
         53,
@@ -702,6 +701,7 @@
         51,
         51,
         53,
+        56,
         56
       ],
       "forecastKey": "Petaling Jaya"
@@ -712,11 +712,10 @@
       "state": "Selangor",
       "lat": 3.10475,
       "lon": 101.556192,
-      "api": 57,
+      "api": 61,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-21T03:00:00",
+      "readingTime": "2026-12-21T07:00:00",
       "history": [
-        55,
         58,
         55,
         56,
@@ -739,7 +738,8 @@
         53,
         53,
         55,
-        57
+        57,
+        61
       ],
       "forecastKey": "Shah Alam"
     },
@@ -749,11 +749,10 @@
       "state": "Selangor",
       "lat": 3.014899,
       "lon": 101.413136,
-      "api": 60,
+      "api": 63,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-21T03:00:00",
+      "readingTime": "2026-12-21T07:00:00",
       "history": [
-        60,
         58,
         60,
         59,
@@ -776,7 +775,8 @@
         53,
         52,
         54,
-        60
+        60,
+        63
       ],
       "forecastKey": "Klang"
     },
@@ -786,11 +786,10 @@
       "state": "Selangor",
       "lat": 2.816668,
       "lon": 101.623043,
-      "api": 52,
+      "api": 53,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-21T03:00:00",
+      "readingTime": "2026-12-21T07:00:00",
       "history": [
-        52,
         51,
         54,
         55,
@@ -813,7 +812,8 @@
         43,
         38,
         48,
-        52
+        52,
+        53
       ],
       "forecastKey": "Banting"
     },
@@ -823,11 +823,10 @@
       "state": "Negeri Sembilan",
       "lat": 2.821676,
       "lon": 101.81153,
-      "api": 30,
+      "api": 32,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-21T03:00:00",
+      "readingTime": "2026-12-21T07:00:00",
       "history": [
-        54,
         39,
         39,
         48,
@@ -850,7 +849,8 @@
         30,
         29,
         29,
-        30
+        30,
+        32
       ],
       "forecastKey": "Nilai"
     },
@@ -860,11 +860,10 @@
       "state": "Negeri Sembilan",
       "lat": 2.723441,
       "lon": 101.968395,
-      "api": 29,
+      "api": 30,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-21T03:00:00",
+      "readingTime": "2026-12-21T07:00:00",
       "history": [
-        53,
         49,
         31,
         24,
@@ -887,7 +886,8 @@
         22,
         22,
         24,
-        29
+        29,
+        30
       ],
       "forecastKey": "Seremban"
     },
@@ -897,11 +897,10 @@
       "state": "Negeri Sembilan",
       "lat": 2.441332,
       "lon": 101.866829,
-      "api": 27,
+      "api": 28,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-21T03:00:00",
+      "readingTime": "2026-12-21T07:00:00",
       "history": [
-        43,
         36,
         59,
         56,
@@ -924,7 +923,8 @@
         36,
         25,
         25,
-        27
+        27,
+        28
       ],
       "forecastKey": "Port Dickson"
     },
@@ -934,11 +934,10 @@
       "state": "Melaka",
       "lat": 2.37091,
       "lon": 102.223199,
-      "api": 20,
+      "api": 21,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-21T03:00:00",
+      "readingTime": "2026-12-21T07:00:00",
       "history": [
-        32,
         25,
         23,
         22,
@@ -961,7 +960,8 @@
         24,
         22,
         19,
-        20
+        20,
+        21
       ],
       "forecastKey": "Alor Gajah"
     },
@@ -971,11 +971,10 @@
       "state": "Melaka",
       "lat": 2.268461,
       "lon": 102.193636,
-      "api": 36,
+      "api": 38,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-21T03:00:00",
+      "readingTime": "2026-12-21T07:00:00",
       "history": [
-        39,
         32,
         29,
         27,
@@ -998,7 +997,8 @@
         40,
         39,
         37,
-        36
+        36,
+        38
       ],
       "forecastKey": "Melaka"
     },
@@ -1008,11 +1008,10 @@
       "state": "Melaka",
       "lat": 2.190929,
       "lon": 102.257066,
-      "api": 28,
+      "api": 27,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-21T03:00:00",
+      "readingTime": "2026-12-21T07:00:00",
       "history": [
-        33,
         33,
         32,
         24,
@@ -1035,7 +1034,8 @@
         32,
         31,
         27,
-        28
+        28,
+        27
       ],
       "forecastKey": "Bandaraya Melaka"
     },
@@ -1045,11 +1045,10 @@
       "state": "Johor",
       "lat": 2.49401,
       "lon": 102.863487,
-      "api": 28,
+      "api": 30,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-21T03:00:00",
+      "readingTime": "2026-12-21T07:00:00",
       "history": [
-        42,
         39,
         37,
         25,
@@ -1072,7 +1071,8 @@
         27,
         26,
         25,
-        28
+        28,
+        30
       ],
       "forecastKey": "Segamat"
     },
@@ -1082,11 +1082,10 @@
       "state": "Johor",
       "lat": 1.919098,
       "lon": 102.86584,
-      "api": 22,
+      "api": 23,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-21T03:00:00",
+      "readingTime": "2026-12-21T07:00:00",
       "history": [
-        30,
         26,
         32,
         23,
@@ -1109,7 +1108,8 @@
         21,
         19,
         21,
-        22
+        22,
+        23
       ],
       "forecastKey": "Batu Pahat"
     },
@@ -1119,11 +1119,10 @@
       "state": "Johor",
       "lat": 2.036936,
       "lon": 103.312179,
-      "api": 19,
+      "api": 21,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-21T03:00:00",
+      "readingTime": "2026-12-21T07:00:00",
       "history": [
-        32,
         27,
         23,
         21,
@@ -1146,7 +1145,8 @@
         17,
         17,
         17,
-        19
+        19,
+        21
       ],
       "forecastKey": "Kluang"
     },
@@ -1156,11 +1156,10 @@
       "state": "Johor",
       "lat": 1.494616,
       "lon": 103.735922,
-      "api": 31,
+      "api": 33,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-21T03:00:00",
+      "readingTime": "2026-12-21T07:00:00",
       "history": [
-        52,
         46,
         47,
         38,
@@ -1183,7 +1182,8 @@
         32,
         29,
         28,
-        31
+        31,
+        33
       ],
       "forecastKey": "Johor"
     },
@@ -1193,11 +1193,10 @@
       "state": "Johor",
       "lat": 1.470121,
       "lon": 103.89366,
-      "api": 36,
+      "api": 41,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-21T03:00:00",
+      "readingTime": "2026-12-21T07:00:00",
       "history": [
-        45,
         43,
         41,
         35,
@@ -1220,7 +1219,8 @@
         38,
         33,
         32,
-        36
+        36,
+        41
       ],
       "forecastKey": "Pasir Gudang"
     },
@@ -1230,11 +1230,10 @@
       "state": "Johor",
       "lat": 1.389999,
       "lon": 104.14956,
-      "api": 23,
+      "api": 26,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-21T03:00:00",
+      "readingTime": "2026-12-21T07:00:00",
       "history": [
-        38,
         32,
         31,
         29,
@@ -1257,7 +1256,8 @@
         25,
         23,
         21,
-        23
+        23,
+        26
       ],
       "forecastKey": "Johor"
     },
@@ -1267,11 +1267,10 @@
       "state": "Johor",
       "lat": 1.564027,
       "lon": 104.22533,
-      "api": 16,
+      "api": 17,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-21T03:00:00",
+      "readingTime": "2026-12-21T07:00:00",
       "history": [
-        20,
         20,
         24,
         22,
@@ -1294,7 +1293,8 @@
         17,
         16,
         15,
-        16
+        16,
+        17
       ],
       "forecastKey": "Kota Tinggi"
     },
@@ -1306,9 +1306,8 @@
       "lon": 103.419193,
       "api": 23,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-21T03:00:00",
+      "readingTime": "2026-12-21T07:00:00",
       "history": [
-        22,
         21,
         16,
         16,
@@ -1331,6 +1330,7 @@
         21,
         23,
         23,
+        23,
         23
       ],
       "forecastKey": "Rompin"
@@ -1341,11 +1341,10 @@
       "state": "Pahang",
       "lat": 3.470806,
       "lon": 102.378663,
-      "api": 22,
+      "api": 20,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-21T03:00:00",
+      "readingTime": "2026-12-21T07:00:00",
       "history": [
-        20,
         22,
         18,
         19,
@@ -1368,7 +1367,8 @@
         17,
         16,
         19,
-        22
+        22,
+        20
       ],
       "forecastKey": "Temerloh"
     },
@@ -1380,9 +1380,8 @@
       "lon": 102.366683,
       "api": 27,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-21T03:00:00",
+      "readingTime": "2026-12-21T07:00:00",
       "history": [
-        16,
         24,
         24,
         22,
@@ -1405,6 +1404,7 @@
         23,
         27,
         28,
+        27,
         27
       ],
       "forecastKey": "Jerantut"
@@ -1415,11 +1415,10 @@
       "state": "Pahang",
       "lat": 3.819228,
       "lon": 103.296553,
-      "api": 23,
+      "api": 25,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-21T03:00:00",
+      "readingTime": "2026-12-21T07:00:00",
       "history": [
-        36,
         32,
         25,
         30,
@@ -1442,7 +1441,8 @@
         19,
         22,
         23,
-        23
+        23,
+        25
       ],
       "forecastKey": "Pahang"
     },
@@ -1452,11 +1452,10 @@
       "state": "Pahang",
       "lat": 3.960669,
       "lon": 103.382182,
-      "api": 35,
+      "api": 34,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-21T03:00:00",
+      "readingTime": "2026-12-21T07:00:00",
       "history": [
-        46,
         56,
         37,
         47,
@@ -1479,7 +1478,8 @@
         44,
         40,
         39,
-        35
+        35,
+        34
       ],
       "forecastKey": "Pahang"
     },
@@ -1491,9 +1491,8 @@
       "lon": 103.425839,
       "api": 23,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-21T03:00:00",
+      "readingTime": "2026-12-21T07:00:00",
       "history": [
-        25,
         20,
         19,
         29,
@@ -1516,6 +1515,7 @@
         18,
         21,
         22,
+        23,
         23
       ],
       "forecastKey": "Kemaman"
@@ -1526,11 +1526,10 @@
       "state": "Terengganu",
       "lat": 4.598131,
       "lon": 103.434793,
-      "api": 24,
+      "api": 27,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-21T03:00:00",
+      "readingTime": "2026-12-21T07:00:00",
       "history": [
-        23,
         25,
         26,
         28,
@@ -1553,7 +1552,8 @@
         17,
         19,
         22,
-        24
+        24,
+        27
       ],
       "forecastKey": "Paka"
     },
@@ -1563,11 +1563,10 @@
       "state": "Terengganu",
       "lat": 5.308144,
       "lon": 103.120435,
-      "api": 40,
+      "api": 44,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-21T03:00:00",
+      "readingTime": "2026-12-21T07:00:00",
       "history": [
-        37,
         30,
         34,
         38,
@@ -1590,7 +1589,8 @@
         36,
         40,
         41,
-        40
+        40,
+        44
       ],
       "forecastKey": "Kuala Terengganu"
     },
@@ -1600,11 +1600,10 @@
       "state": "Terengganu",
       "lat": 5.743342,
       "lon": 102.513478,
-      "api": 34,
+      "api": 33,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-21T03:00:00",
+      "readingTime": "2026-12-21T07:00:00",
       "history": [
-        16,
         19,
         22,
         33,
@@ -1627,7 +1626,8 @@
         21,
         26,
         32,
-        34
+        34,
+        33
       ],
       "forecastKey": "Besut"
     },
@@ -1637,11 +1637,10 @@
       "state": "Kelantan",
       "lat": 5.811251,
       "lon": 102.134517,
-      "api": 56,
+      "api": 55,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-21T03:00:00",
+      "readingTime": "2026-12-21T07:00:00",
       "history": [
-        40,
         41,
         39,
         46,
@@ -1664,7 +1663,8 @@
         54,
         55,
         56,
-        56
+        56,
+        55
       ],
       "forecastKey": "Tanah Merah"
     },
@@ -1674,11 +1674,10 @@
       "state": "Kelantan",
       "lat": 6.147439,
       "lon": 102.249233,
-      "api": 41,
+      "api": 40,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-21T03:00:00",
+      "readingTime": "2026-12-21T07:00:00",
       "history": [
-        27,
         26,
         26,
         36,
@@ -1701,7 +1700,8 @@
         50,
         51,
         41,
-        41
+        41,
+        40
       ],
       "forecastKey": "Kota Bharu"
     },
@@ -1713,9 +1713,8 @@
       "lon": 117.935858,
       "api": 39,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-21T03:00:00",
+      "readingTime": "2026-12-21T07:00:00",
       "history": [
-        67,
         67,
         65,
         65,
@@ -1738,6 +1737,7 @@
         41,
         45,
         43,
+        39,
         39
       ],
       "forecastKey": "Tawau"
@@ -1748,11 +1748,10 @@
       "state": "Sabah",
       "lat": 5.864474,
       "lon": 118.091062,
-      "api": 29,
+      "api": 28,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-21T03:00:00",
+      "readingTime": "2026-12-21T07:00:00",
       "history": [
-        27,
         30,
         35,
         37,
@@ -1775,7 +1774,8 @@
         36,
         33,
         30,
-        29
+        29,
+        28
       ],
       "forecastKey": "Sandakan"
     },
@@ -1787,9 +1787,8 @@
       "lon": 116.056388,
       "api": 53,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-21T03:00:00",
+      "readingTime": "2026-12-21T07:00:00",
       "history": [
-        48,
         52,
         37,
         41,
@@ -1812,6 +1811,7 @@
         55,
         55,
         53,
+        53,
         53
       ],
       "forecastKey": "Kota Kinabalu"
@@ -1824,9 +1824,8 @@
       "lon": 115.88833,
       "api": 20,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-21T03:00:00",
+      "readingTime": "2026-12-21T07:00:00",
       "history": [
-        54,
         18,
         18,
         17,
@@ -1849,6 +1848,7 @@
         22,
         19,
         18,
+        20,
         20
       ],
       "forecastKey": "Sabah"
@@ -1859,11 +1859,10 @@
       "state": "Sabah",
       "lat": 5.339426,
       "lon": 116.163683,
-      "api": 54,
+      "api": 56,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-21T03:00:00",
+      "readingTime": "2026-12-21T07:00:00",
       "history": [
-        52,
         46,
         27,
         27,
@@ -1886,7 +1885,8 @@
         35,
         41,
         53,
-        54
+        54,
+        56
       ],
       "forecastKey": "Keningau"
     },
@@ -1896,11 +1896,10 @@
       "state": "Labuan",
       "lat": 5.298106,
       "lon": 115.232276,
-      "api": 42,
+      "api": 40,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-21T03:00:00",
+      "readingTime": "2026-12-21T07:00:00",
       "history": [
-        55,
         55,
         57,
         57,
@@ -1923,7 +1922,8 @@
         36,
         39,
         42,
-        42
+        42,
+        40
       ],
       "forecastKey": "Labuan"
     },
@@ -1933,11 +1933,10 @@
       "state": "Sarawak",
       "lat": 4.758824,
       "lon": 115.01366,
-      "api": 26,
+      "api": 25,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-21T03:00:00",
+      "readingTime": "2026-12-21T07:00:00",
       "history": [
-        36,
         37,
         27,
         28,
@@ -1960,7 +1959,8 @@
         27,
         28,
         27,
-        26
+        26,
+        25
       ],
       "forecastKey": "Limbang"
     },
@@ -1972,9 +1972,8 @@
       "lon": 114.043375,
       "api": 31,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-21T03:00:00",
+      "readingTime": "2026-12-21T07:00:00",
       "history": [
-        24,
         26,
         27,
         28,
@@ -1997,6 +1996,7 @@
         33,
         31,
         31,
+        31,
         31
       ],
       "forecastKey": "Sarawak"
@@ -2007,11 +2007,10 @@
       "state": "Sarawak",
       "lat": 4.424563,
       "lon": 114.012368,
-      "api": 53,
+      "api": 41,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-21T03:00:00",
+      "readingTime": "2026-12-21T07:00:00",
       "history": [
-        34,
         40,
         32,
         31,
@@ -2034,7 +2033,8 @@
         54,
         53,
         53,
-        53
+        53,
+        41
       ],
       "forecastKey": "Miri"
     },
@@ -2044,11 +2044,10 @@
       "state": "Sarawak",
       "lat": 3.532722,
       "lon": 113.325812,
-      "api": 50,
+      "api": 51,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-21T03:00:00",
+      "readingTime": "2026-12-21T07:00:00",
       "history": [
-        51,
         57,
         60,
         60,
@@ -2071,7 +2070,8 @@
         47,
         48,
         48,
-        50
+        50,
+        51
       ],
       "forecastKey": "Sarawak"
     },
@@ -2081,11 +2081,10 @@
       "state": "Sarawak",
       "lat": 3.177155,
       "lon": 113.041171,
-      "api": 47,
+      "api": 42,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-21T03:00:00",
+      "readingTime": "2026-12-21T07:00:00",
       "history": [
-        41,
         51,
         53,
         52,
@@ -2108,7 +2107,8 @@
         52,
         53,
         52,
-        47
+        47,
+        42
       ],
       "forecastKey": "Bintulu"
     },
@@ -2118,11 +2118,10 @@
       "state": "Sarawak",
       "lat": 2.870617,
       "lon": 112.019994,
-      "api": 25,
+      "api": 24,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-21T03:00:00",
+      "readingTime": "2026-12-21T07:00:00",
       "history": [
-        17,
         25,
         33,
         25,
@@ -2145,7 +2144,8 @@
         22,
         27,
         26,
-        25
+        25,
+        24
       ],
       "forecastKey": "Mukah"
     },
@@ -2155,11 +2155,10 @@
       "state": "Sarawak",
       "lat": 2.014548,
       "lon": 112.927323,
-      "api": 28,
+      "api": 30,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-21T03:00:00",
+      "readingTime": "2026-12-21T07:00:00",
       "history": [
-        22,
         23,
         36,
         31,
@@ -2182,7 +2181,8 @@
         24,
         25,
         28,
-        28
+        28,
+        30
       ],
       "forecastKey": "Kapit"
     },
@@ -2192,11 +2192,10 @@
       "state": "Sarawak",
       "lat": 2.314322,
       "lon": 111.831933,
-      "api": 38,
+      "api": 37,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-21T03:00:00",
+      "readingTime": "2026-12-21T07:00:00",
       "history": [
-        35,
         37,
         45,
         47,
@@ -2219,7 +2218,8 @@
         33,
         37,
         37,
-        38
+        38,
+        37
       ],
       "forecastKey": "Sibu"
     },
@@ -2229,11 +2229,10 @@
       "state": "Sarawak",
       "lat": 2.132909,
       "lon": 111.522885,
-      "api": 24,
+      "api": 25,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-21T03:00:00",
+      "readingTime": "2026-12-21T07:00:00",
       "history": [
-        29,
         21,
         32,
         35,
@@ -2256,7 +2255,8 @@
         22,
         22,
         21,
-        24
+        24,
+        25
       ],
       "forecastKey": "Sarikei"
     },
@@ -2266,11 +2266,10 @@
       "state": "Sarawak",
       "lat": 1.219718,
       "lon": 111.464871,
-      "api": 16,
+      "api": 17,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-21T03:00:00",
+      "readingTime": "2026-12-21T07:00:00",
       "history": [
-        32,
         25,
         31,
         41,
@@ -2293,7 +2292,8 @@
         17,
         17,
         16,
-        16
+        16,
+        17
       ],
       "forecastKey": "Sri Aman"
     },
@@ -2303,11 +2303,10 @@
       "state": "Sarawak",
       "lat": 1.454806,
       "lon": 110.491506,
-      "api": 42,
+      "api": 25,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-21T03:00:00",
+      "readingTime": "2026-12-21T07:00:00",
       "history": [
-        32,
         31,
         31,
         28,
@@ -2330,7 +2329,8 @@
         46,
         43,
         43,
-        42
+        42,
+        25
       ],
       "forecastKey": "Samarahan"
     },
@@ -2342,9 +2342,8 @@
       "lon": 110.388916,
       "api": 27,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-21T03:00:00",
+      "readingTime": "2026-12-21T07:00:00",
       "history": [
-        30,
         44,
         41,
         33,
@@ -2367,6 +2366,7 @@
         32,
         35,
         27,
+        27,
         27
       ],
       "forecastKey": "Kuching"
@@ -2377,11 +2377,10 @@
       "state": "Johor",
       "lat": 2.295748,
       "lon": 102.571313,
-      "api": 27,
+      "api": 32,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-21T03:00:00",
+      "readingTime": "2026-12-21T07:00:00",
       "history": [
-        37,
         29,
         40,
         31,
@@ -2404,7 +2403,8 @@
         33,
         31,
         29,
-        27
+        27,
+        32
       ],
       "forecastKey": "Tangkak"
     },
@@ -2414,11 +2414,10 @@
       "state": "Selangor",
       "lat": 2.978644,
       "lon": 101.490107,
-      "api": 107,
+      "api": 151,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-21T03:00:00",
+      "readingTime": "2026-12-21T07:00:00",
       "history": [
-        82,
         85,
         84,
         86,
@@ -2441,7 +2440,8 @@
         93,
         93,
         95,
-        107
+        107,
+        151
       ],
       "forecastKey": "Selangor"
     },
@@ -2453,9 +2453,8 @@
       "lon": 110.56807,
       "api": 13,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-21T03:00:00",
+      "readingTime": "2026-12-21T07:00:00",
       "history": [
-        25,
         21,
         31,
         35,
@@ -2478,6 +2477,7 @@
         15,
         16,
         15,
+        13,
         13
       ],
       "forecastKey": "Sarawak"
@@ -2488,11 +2488,10 @@
       "state": "Sabah",
       "lat": 6.097122,
       "lon": 116.166392,
-      "api": 195,
+      "api": 221,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-21T03:00:00",
+      "readingTime": "2026-12-21T07:00:00",
       "history": [
-        60,
         52,
         44,
         55,
@@ -2515,7 +2514,8 @@
         162,
         161,
         181,
-        195
+        195,
+        221
       ],
       "forecastKey": "Sabah"
     }

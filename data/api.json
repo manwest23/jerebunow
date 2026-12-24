@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T19:53:36.676Z",
+  "updated": "2026-12-24T00:10:42.305Z",
   "source": "Air: DOE Malaysia APIMS (eqms.doe.gov.my). Forecast: MET Malaysia (api.data.gov.my)",
   "sample": false,
   "stations": [
@@ -9,11 +9,10 @@
       "state": "Perlis",
       "lat": 6.429928,
       "lon": 100.210937,
-      "api": 54,
+      "api": 56,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-24T03:00:00",
+      "readingTime": "2026-12-24T08:00:00",
       "history": [
-        45,
         45,
         42,
         41,
@@ -36,7 +35,8 @@
         43,
         45,
         51,
-        54
+        54,
+        56
       ],
       "forecastKey": "Kangar"
     },
@@ -46,11 +46,10 @@
       "state": "Kedah",
       "lat": 6.331608,
       "lon": 99.858461,
-      "api": 47,
+      "api": 50,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-24T03:00:00",
+      "readingTime": "2026-12-24T08:00:00",
       "history": [
-        43,
         40,
         38,
         35,
@@ -73,7 +72,8 @@
         54,
         39,
         42,
-        47
+        47,
+        50
       ],
       "forecastKey": "Langkawi"
     },
@@ -83,11 +83,10 @@
       "state": "Kedah",
       "lat": 6.13713,
       "lon": 100.346857,
-      "api": 53,
+      "api": 55,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-24T03:00:00",
+      "readingTime": "2026-12-24T08:00:00",
       "history": [
-        47,
         43,
         41,
         41,
@@ -110,7 +109,8 @@
         41,
         46,
         50,
-        53
+        53,
+        55
       ],
       "forecastKey": "Kedah"
     },
@@ -120,11 +120,10 @@
       "state": "Kedah",
       "lat": 5.629709,
       "lon": 100.46771,
-      "api": 56,
+      "api": 59,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-24T03:00:00",
+      "readingTime": "2026-12-24T08:00:00",
       "history": [
-        56,
         55,
         55,
         57,
@@ -147,7 +146,8 @@
         50,
         52,
         53,
-        56
+        56,
+        59
       ],
       "forecastKey": "Sungai Petani"
     },
@@ -157,11 +157,10 @@
       "state": "Kedah",
       "lat": 5.401634,
       "lon": 100.589653,
-      "api": 47,
+      "api": 49,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-24T03:00:00",
+      "readingTime": "2026-12-24T08:00:00",
       "history": [
-        53,
         53,
         52,
         45,
@@ -184,7 +183,8 @@
         50,
         51,
         51,
-        47
+        47,
+        49
       ],
       "forecastKey": "Kedah"
     },
@@ -194,11 +194,10 @@
       "state": "Pulau Pinang",
       "lat": 5.398419,
       "lon": 100.403976,
-      "api": 56,
+      "api": 57,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-24T03:00:00",
+      "readingTime": "2026-12-24T08:00:00",
       "history": [
-        55,
         55,
         55,
         55,
@@ -221,7 +220,8 @@
         48,
         48,
         53,
-        56
+        56,
+        57
       ],
       "forecastKey": "Pulau Pinang"
     },
@@ -233,9 +233,8 @@
       "lon": 100.443457,
       "api": 58,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-24T03:00:00",
+      "readingTime": "2026-12-24T08:00:00",
       "history": [
-        56,
         54,
         54,
         53,
@@ -258,6 +257,7 @@
         48,
         51,
         53,
+        58,
         58
       ],
       "forecastKey": "Pulau Pinang"
@@ -268,11 +268,10 @@
       "state": "Pulau Pinang",
       "lat": 5.356226,
       "lon": 100.30794,
-      "api": 54,
+      "api": 55,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-24T03:00:00",
+      "readingTime": "2026-12-24T08:00:00",
       "history": [
-        54,
         53,
         53,
         53,
@@ -295,7 +294,8 @@
         49,
         48,
         50,
-        54
+        54,
+        55
       ],
       "forecastKey": "Pulau Pinang"
     },
@@ -305,11 +305,10 @@
       "state": "Pulau Pinang",
       "lat": 5.337128,
       "lon": 100.216642,
-      "api": 53,
+      "api": 54,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-24T03:00:00",
+      "readingTime": "2026-12-24T08:00:00",
       "history": [
-        54,
         47,
         44,
         43,
@@ -332,7 +331,8 @@
         43,
         46,
         50,
-        53
+        53,
+        54
       ],
       "forecastKey": "Balik Pulau"
     },
@@ -344,9 +344,8 @@
       "lon": 100.679133,
       "api": 47,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-24T03:00:00",
+      "readingTime": "2026-12-24T08:00:00",
       "history": [
-        46,
         40,
         43,
         41,
@@ -369,6 +368,7 @@
         45,
         43,
         43,
+        47,
         47
       ],
       "forecastKey": "Taiping"
@@ -379,11 +379,10 @@
       "state": "Perak",
       "lat": 4.629462,
       "lon": 101.116669,
-      "api": 46,
+      "api": 51,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-24T03:00:00",
+      "readingTime": "2026-12-24T08:00:00",
       "history": [
-        59,
         56,
         56,
         55,
@@ -406,7 +405,8 @@
         52,
         52,
         49,
-        46
+        46,
+        51
       ],
       "forecastKey": "Perak"
     },
@@ -416,11 +416,10 @@
       "state": "Perak",
       "lat": 4.553367,
       "lon": 101.080261,
-      "api": 50,
+      "api": 52,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-24T03:00:00",
+      "readingTime": "2026-12-24T08:00:00",
       "history": [
-        58,
         56,
         57,
         58,
@@ -443,7 +442,8 @@
         47,
         43,
         49,
-        50
+        50,
+        52
       ],
       "forecastKey": "Perak"
     },
@@ -453,11 +453,10 @@
       "state": "Perak",
       "lat": 4.200385,
       "lon": 100.663346,
-      "api": 29,
+      "api": 28,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-24T03:00:00",
+      "readingTime": "2026-12-24T08:00:00",
       "history": [
-        37,
         36,
         36,
         35,
@@ -480,7 +479,8 @@
         29,
         28,
         25,
-        29
+        29,
+        28
       ],
       "forecastKey": "Perak"
     },
@@ -490,11 +490,10 @@
       "state": "Perak",
       "lat": 3.687721,
       "lon": 101.524446,
-      "api": 42,
+      "api": 44,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-24T03:00:00",
+      "readingTime": "2026-12-24T08:00:00",
       "history": [
-        46,
         45,
         42,
         40,
@@ -517,7 +516,8 @@
         43,
         43,
         36,
-        42
+        42,
+        44
       ],
       "forecastKey": "Perak"
     },
@@ -527,11 +527,10 @@
       "state": "Kuala Lumpur",
       "lat": 3.212429,
       "lon": 101.682218,
-      "api": 32,
+      "api": 36,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-24T03:00:00",
+      "readingTime": "2026-12-24T08:00:00",
       "history": [
-        40,
         40,
         40,
         40,
@@ -554,7 +553,8 @@
         39,
         37,
         32,
-        32
+        32,
+        36
       ],
       "forecastKey": "WP Kuala Lumpur"
     },
@@ -564,11 +564,10 @@
       "state": "Kuala Lumpur",
       "lat": 3.10626,
       "lon": 101.717931,
-      "api": 49,
+      "api": 52,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-24T03:00:00",
+      "readingTime": "2026-12-24T08:00:00",
       "history": [
-        44,
         51,
         52,
         50,
@@ -591,7 +590,8 @@
         53,
         52,
         50,
-        49
+        49,
+        52
       ],
       "forecastKey": "Cheras"
     },
@@ -601,11 +601,10 @@
       "state": "Putrajaya",
       "lat": 2.915793,
       "lon": 101.690946,
-      "api": 40,
+      "api": 42,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-24T03:00:00",
+      "readingTime": "2026-12-24T08:00:00",
       "history": [
-        53,
         56,
         59,
         60,
@@ -628,7 +627,8 @@
         56,
         52,
         42,
-        40
+        40,
+        42
       ],
       "forecastKey": "Putrajaya"
     },
@@ -638,11 +638,10 @@
       "state": "Selangor",
       "lat": 3.321362,
       "lon": 101.256249,
-      "api": 40,
+      "api": 34,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-24T03:00:00",
+      "readingTime": "2026-12-24T08:00:00",
       "history": [
-        50,
         41,
         31,
         30,
@@ -665,7 +664,8 @@
         41,
         38,
         38,
-        40
+        40,
+        34
       ],
       "forecastKey": "Kuala Selangor"
     },
@@ -675,11 +675,10 @@
       "state": "Selangor",
       "lat": 3.130875,
       "lon": 101.60868,
-      "api": 36,
+      "api": 38,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-24T03:00:00",
+      "readingTime": "2026-12-24T08:00:00",
       "history": [
-        53,
         52,
         55,
         55,
@@ -702,7 +701,8 @@
         55,
         54,
         39,
-        36
+        36,
+        38
       ],
       "forecastKey": "Petaling Jaya"
     },
@@ -712,11 +712,10 @@
       "state": "Selangor",
       "lat": 3.10475,
       "lon": 101.556192,
-      "api": 46,
+      "api": 49,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-24T03:00:00",
+      "readingTime": "2026-12-24T08:00:00",
       "history": [
-        55,
         55,
         60,
         60,
@@ -739,7 +738,8 @@
         51,
         49,
         46,
-        46
+        46,
+        49
       ],
       "forecastKey": "Shah Alam"
     },
@@ -751,9 +751,8 @@
       "lon": 101.413136,
       "api": 47,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-24T03:00:00",
+      "readingTime": "2026-12-24T08:00:00",
       "history": [
-        57,
         57,
         60,
         61,
@@ -776,6 +775,7 @@
         52,
         38,
         37,
+        47,
         47
       ],
       "forecastKey": "Klang"
@@ -786,11 +786,10 @@
       "state": "Selangor",
       "lat": 2.816668,
       "lon": 101.623043,
-      "api": 34,
+      "api": 35,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-24T03:00:00",
+      "readingTime": "2026-12-24T08:00:00",
       "history": [
-        53,
         58,
         59,
         60,
@@ -813,7 +812,8 @@
         51,
         40,
         30,
-        34
+        34,
+        35
       ],
       "forecastKey": "Banting"
     },
@@ -823,11 +823,10 @@
       "state": "Negeri Sembilan",
       "lat": 2.821676,
       "lon": 101.81153,
-      "api": 30,
+      "api": 33,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-24T03:00:00",
+      "readingTime": "2026-12-24T08:00:00",
       "history": [
-        33,
         31,
         31,
         33,
@@ -850,7 +849,8 @@
         50,
         42,
         32,
-        30
+        30,
+        33
       ],
       "forecastKey": "Nilai"
     },
@@ -862,9 +862,8 @@
       "lon": 101.968395,
       "api": 18,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-24T03:00:00",
+      "readingTime": "2026-12-24T08:00:00",
       "history": [
-        33,
         33,
         32,
         30,
@@ -887,6 +886,7 @@
         42,
         37,
         26,
+        18,
         18
       ],
       "forecastKey": "Seremban"
@@ -897,11 +897,10 @@
       "state": "Negeri Sembilan",
       "lat": 2.441332,
       "lon": 101.866829,
-      "api": 28,
+      "api": 33,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-24T03:00:00",
+      "readingTime": "2026-12-24T08:00:00",
       "history": [
-        35,
         37,
         37,
         40,
@@ -924,7 +923,8 @@
         43,
         37,
         29,
-        28
+        28,
+        33
       ],
       "forecastKey": "Port Dickson"
     },
@@ -934,11 +934,10 @@
       "state": "Melaka",
       "lat": 2.37091,
       "lon": 102.223199,
-      "api": 17,
+      "api": 21,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-24T03:00:00",
+      "readingTime": "2026-12-24T08:00:00",
       "history": [
-        25,
         27,
         28,
         28,
@@ -961,7 +960,8 @@
         31,
         25,
         18,
-        17
+        17,
+        21
       ],
       "forecastKey": "Alor Gajah"
     },
@@ -971,11 +971,10 @@
       "state": "Melaka",
       "lat": 2.268461,
       "lon": 102.193636,
-      "api": 23,
+      "api": 26,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-24T03:00:00",
+      "readingTime": "2026-12-24T08:00:00",
       "history": [
-        30,
         33,
         31,
         33,
@@ -998,7 +997,8 @@
         39,
         31,
         26,
-        23
+        23,
+        26
       ],
       "forecastKey": "Melaka"
     },
@@ -1008,11 +1008,10 @@
       "state": "Melaka",
       "lat": 2.190929,
       "lon": 102.257066,
-      "api": 16,
+      "api": 17,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-24T03:00:00",
+      "readingTime": "2026-12-24T08:00:00",
       "history": [
-        27,
         28,
         30,
         30,
@@ -1035,7 +1034,8 @@
         28,
         23,
         19,
-        16
+        16,
+        17
       ],
       "forecastKey": "Bandaraya Melaka"
     },
@@ -1045,11 +1045,10 @@
       "state": "Johor",
       "lat": 2.49401,
       "lon": 102.863487,
-      "api": 28,
+      "api": 29,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-24T03:00:00",
+      "readingTime": "2026-12-24T08:00:00",
       "history": [
-        24,
         26,
         27,
         28,
@@ -1072,7 +1071,8 @@
         30,
         28,
         26,
-        28
+        28,
+        29
       ],
       "forecastKey": "Segamat"
     },
@@ -1082,11 +1082,10 @@
       "state": "Johor",
       "lat": 1.919098,
       "lon": 102.86584,
-      "api": 16,
+      "api": 17,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-24T03:00:00",
+      "readingTime": "2026-12-24T08:00:00",
       "history": [
-        26,
         25,
         26,
         26,
@@ -1109,7 +1108,8 @@
         30,
         27,
         20,
-        16
+        16,
+        17
       ],
       "forecastKey": "Batu Pahat"
     },
@@ -1119,11 +1119,10 @@
       "state": "Johor",
       "lat": 2.036936,
       "lon": 103.312179,
-      "api": 21,
+      "api": 25,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-24T03:00:00",
+      "readingTime": "2026-12-24T08:00:00",
       "history": [
-        28,
         30,
         27,
         28,
@@ -1146,7 +1145,8 @@
         26,
         24,
         20,
-        21
+        21,
+        25
       ],
       "forecastKey": "Kluang"
     },
@@ -1156,11 +1156,10 @@
       "state": "Johor",
       "lat": 1.494616,
       "lon": 103.735922,
-      "api": 34,
+      "api": 36,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-24T03:00:00",
+      "readingTime": "2026-12-24T08:00:00",
       "history": [
-        39,
         44,
         44,
         43,
@@ -1183,7 +1182,8 @@
         32,
         31,
         33,
-        34
+        34,
+        36
       ],
       "forecastKey": "Johor"
     },
@@ -1193,11 +1193,10 @@
       "state": "Johor",
       "lat": 1.470121,
       "lon": 103.89366,
-      "api": 29,
+      "api": 31,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-24T03:00:00",
+      "readingTime": "2026-12-24T08:00:00",
       "history": [
-        40,
         40,
         37,
         35,
@@ -1220,7 +1219,8 @@
         31,
         35,
         31,
-        29
+        29,
+        31
       ],
       "forecastKey": "Pasir Gudang"
     },
@@ -1232,9 +1232,8 @@
       "lon": 104.14956,
       "api": 24,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-24T03:00:00",
+      "readingTime": "2026-12-24T08:00:00",
       "history": [
-        19,
         19,
         20,
         21,
@@ -1257,6 +1256,7 @@
         19,
         20,
         23,
+        24,
         24
       ],
       "forecastKey": "Johor"
@@ -1267,11 +1267,10 @@
       "state": "Johor",
       "lat": 1.564027,
       "lon": 104.22533,
-      "api": 27,
+      "api": 26,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-24T03:00:00",
+      "readingTime": "2026-12-24T08:00:00",
       "history": [
-        24,
         25,
         19,
         14,
@@ -1294,7 +1293,8 @@
         22,
         29,
         26,
-        27
+        27,
+        26
       ],
       "forecastKey": "Kota Tinggi"
     },
@@ -1304,11 +1304,10 @@
       "state": "Pahang",
       "lat": 2.927699,
       "lon": 103.419193,
-      "api": 22,
+      "api": 24,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-24T03:00:00",
+      "readingTime": "2026-12-24T08:00:00",
       "history": [
-        20,
         17,
         16,
         15,
@@ -1331,7 +1330,8 @@
         29,
         28,
         23,
-        22
+        22,
+        24
       ],
       "forecastKey": "Rompin"
     },
@@ -1343,9 +1343,8 @@
       "lon": 102.378663,
       "api": 15,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-24T03:00:00",
+      "readingTime": "2026-12-24T08:00:00",
       "history": [
-        23,
         22,
         24,
         25,
@@ -1368,6 +1367,7 @@
         19,
         17,
         16,
+        15,
         15
       ],
       "forecastKey": "Temerloh"
@@ -1378,11 +1378,10 @@
       "state": "Pahang",
       "lat": 3.948312,
       "lon": 102.366683,
-      "api": 29,
+      "api": 31,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-24T03:00:00",
+      "readingTime": "2026-12-24T08:00:00",
       "history": [
-        28,
         26,
         23,
         25,
@@ -1405,7 +1404,8 @@
         18,
         20,
         27,
-        29
+        29,
+        31
       ],
       "forecastKey": "Jerantut"
     },
@@ -1415,11 +1415,10 @@
       "state": "Pahang",
       "lat": 3.819228,
       "lon": 103.296553,
-      "api": 23,
+      "api": 24,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-24T03:00:00",
+      "readingTime": "2026-12-24T08:00:00",
       "history": [
-        21,
         20,
         20,
         22,
@@ -1442,7 +1441,8 @@
         20,
         21,
         21,
-        23
+        23,
+        24
       ],
       "forecastKey": "Pahang"
     },
@@ -1452,11 +1452,10 @@
       "state": "Pahang",
       "lat": 3.960669,
       "lon": 103.382182,
-      "api": 40,
+      "api": 42,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-24T03:00:00",
+      "readingTime": "2026-12-24T08:00:00",
       "history": [
-        34,
         35,
         34,
         36,
@@ -1479,7 +1478,8 @@
         45,
         40,
         43,
-        40
+        40,
+        42
       ],
       "forecastKey": "Pahang"
     },
@@ -1489,11 +1489,10 @@
       "state": "Terengganu",
       "lat": 4.26215,
       "lon": 103.425839,
-      "api": 22,
+      "api": 21,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-24T03:00:00",
+      "readingTime": "2026-12-24T08:00:00",
       "history": [
-        19,
         20,
         19,
         19,
@@ -1516,7 +1515,8 @@
         21,
         23,
         21,
-        22
+        22,
+        21
       ],
       "forecastKey": "Kemaman"
     },
@@ -1526,11 +1526,10 @@
       "state": "Terengganu",
       "lat": 4.598131,
       "lon": 103.434793,
-      "api": 20,
+      "api": 19,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-24T03:00:00",
+      "readingTime": "2026-12-24T08:00:00",
       "history": [
-        18,
         17,
         18,
         20,
@@ -1553,7 +1552,8 @@
         19,
         17,
         19,
-        20
+        20,
+        19
       ],
       "forecastKey": "Paka"
     },
@@ -1563,11 +1563,10 @@
       "state": "Terengganu",
       "lat": 5.308144,
       "lon": 103.120435,
-      "api": 33,
+      "api": 30,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-24T03:00:00",
+      "readingTime": "2026-12-24T08:00:00",
       "history": [
-        29,
         23,
         22,
         21,
@@ -1590,7 +1589,8 @@
         30,
         28,
         32,
-        33
+        33,
+        30
       ],
       "forecastKey": "Kuala Terengganu"
     },
@@ -1600,11 +1600,10 @@
       "state": "Terengganu",
       "lat": 5.743342,
       "lon": 102.513478,
-      "api": 46,
+      "api": 51,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-24T03:00:00",
+      "readingTime": "2026-12-24T08:00:00",
       "history": [
-        26,
         21,
         19,
         18,
@@ -1627,7 +1626,8 @@
         25,
         34,
         32,
-        46
+        46,
+        51
       ],
       "forecastKey": "Besut"
     },
@@ -1637,11 +1637,10 @@
       "state": "Kelantan",
       "lat": 5.811251,
       "lon": 102.134517,
-      "api": 61,
+      "api": 65,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-24T03:00:00",
+      "readingTime": "2026-12-24T08:00:00",
       "history": [
-        56,
         46,
         38,
         36,
@@ -1664,7 +1663,8 @@
         41,
         42,
         53,
-        61
+        61,
+        65
       ],
       "forecastKey": "Tanah Merah"
     },
@@ -1676,9 +1676,8 @@
       "lon": 102.249233,
       "api": 50,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-24T03:00:00",
+      "readingTime": "2026-12-24T08:00:00",
       "history": [
-        45,
         41,
         39,
         39,
@@ -1701,6 +1700,7 @@
         29,
         36,
         42,
+        50,
         50
       ],
       "forecastKey": "Kota Bharu"
@@ -1711,11 +1711,10 @@
       "state": "Sabah",
       "lat": 4.249853,
       "lon": 117.935858,
-      "api": 52,
+      "api": 53,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-24T03:00:00",
+      "readingTime": "2026-12-24T08:00:00",
       "history": [
-        28,
         43,
         47,
         52,
@@ -1738,7 +1737,8 @@
         51,
         51,
         52,
-        52
+        52,
+        53
       ],
       "forecastKey": "Tawau"
     },
@@ -1748,11 +1748,10 @@
       "state": "Sabah",
       "lat": 5.864474,
       "lon": 118.091062,
-      "api": 28,
+      "api": 32,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-24T03:00:00",
+      "readingTime": "2026-12-24T08:00:00",
       "history": [
-        29,
         33,
         30,
         32,
@@ -1775,7 +1774,8 @@
         34,
         31,
         29,
-        28
+        28,
+        32
       ],
       "forecastKey": "Sandakan"
     },
@@ -1785,11 +1785,10 @@
       "state": "Sabah",
       "lat": 5.879672,
       "lon": 116.056388,
-      "api": 56,
+      "api": 55,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-24T03:00:00",
+      "readingTime": "2026-12-24T08:00:00",
       "history": [
-        62,
         59,
         57,
         56,
@@ -1812,7 +1811,8 @@
         54,
         58,
         56,
-        56
+        56,
+        55
       ],
       "forecastKey": "Kota Kinabalu"
     },
@@ -1822,11 +1822,10 @@
       "state": "Sabah",
       "lat": 5.597719,
       "lon": 115.88833,
-      "api": 25,
+      "api": 26,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-24T03:00:00",
+      "readingTime": "2026-12-24T08:00:00",
       "history": [
-        25,
         23,
         20,
         19,
@@ -1849,7 +1848,8 @@
         16,
         20,
         26,
-        25
+        25,
+        26
       ],
       "forecastKey": "Sabah"
     },
@@ -1859,11 +1859,10 @@
       "state": "Sabah",
       "lat": 5.339426,
       "lon": 116.163683,
-      "api": 49,
+      "api": 48,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-24T03:00:00",
+      "readingTime": "2026-12-24T08:00:00",
       "history": [
-        25,
         26,
         25,
         27,
@@ -1886,7 +1885,8 @@
         41,
         42,
         44,
-        49
+        49,
+        48
       ],
       "forecastKey": "Keningau"
     },
@@ -1898,9 +1898,8 @@
       "lon": 115.232276,
       "api": 43,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-24T03:00:00",
+      "readingTime": "2026-12-24T08:00:00",
       "history": [
-        39,
         40,
         41,
         40,
@@ -1923,6 +1922,7 @@
         47,
         51,
         50,
+        43,
         43
       ],
       "forecastKey": "Labuan"
@@ -1933,11 +1933,10 @@
       "state": "Sarawak",
       "lat": 4.758824,
       "lon": 115.01366,
-      "api": 36,
+      "api": 34,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-24T03:00:00",
+      "readingTime": "2026-12-24T08:00:00",
       "history": [
-        33,
         32,
         32,
         27,
@@ -1960,7 +1959,8 @@
         34,
         35,
         37,
-        36
+        36,
+        34
       ],
       "forecastKey": "Limbang"
     },
@@ -1970,11 +1970,10 @@
       "state": "Sarawak",
       "lat": 4.49474,
       "lon": 114.043375,
-      "api": 34,
+      "api": 35,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-24T03:00:00",
+      "readingTime": "2026-12-24T08:00:00",
       "history": [
-        26,
         25,
         25,
         26,
@@ -1997,7 +1996,8 @@
         30,
         32,
         36,
-        34
+        34,
+        35
       ],
       "forecastKey": "Sarawak"
     },
@@ -2007,11 +2007,10 @@
       "state": "Sarawak",
       "lat": 4.424563,
       "lon": 114.012368,
-      "api": 39,
+      "api": 38,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-24T03:00:00",
+      "readingTime": "2026-12-24T08:00:00",
       "history": [
-        30,
         31,
         31,
         33,
@@ -2034,7 +2033,8 @@
         45,
         45,
         43,
-        39
+        39,
+        38
       ],
       "forecastKey": "Miri"
     },
@@ -2044,11 +2044,10 @@
       "state": "Sarawak",
       "lat": 3.532722,
       "lon": 113.325812,
-      "api": 57,
+      "api": 56,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-24T03:00:00",
+      "readingTime": "2026-12-24T08:00:00",
       "history": [
-        53,
         51,
         42,
         34,
@@ -2071,7 +2070,8 @@
         53,
         52,
         54,
-        57
+        57,
+        56
       ],
       "forecastKey": "Sarawak"
     },
@@ -2081,11 +2081,10 @@
       "state": "Sarawak",
       "lat": 3.177155,
       "lon": 113.041171,
-      "api": 58,
+      "api": 52,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-24T03:00:00",
+      "readingTime": "2026-12-24T08:00:00",
       "history": [
-        27,
         27,
         24,
         26,
@@ -2108,7 +2107,8 @@
         60,
         59,
         61,
-        58
+        58,
+        52
       ],
       "forecastKey": "Bintulu"
     },
@@ -2118,11 +2118,10 @@
       "state": "Sarawak",
       "lat": 2.870617,
       "lon": 112.019994,
-      "api": 49,
+      "api": 51,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-24T03:00:00",
+      "readingTime": "2026-12-24T08:00:00",
       "history": [
-        18,
         18,
         17,
         16,
@@ -2145,7 +2144,8 @@
         28,
         39,
         48,
-        49
+        49,
+        51
       ],
       "forecastKey": "Mukah"
     },
@@ -2155,11 +2155,10 @@
       "state": "Sarawak",
       "lat": 2.014548,
       "lon": 112.927323,
-      "api": 33,
+      "api": 31,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-24T03:00:00",
+      "readingTime": "2026-12-24T08:00:00",
       "history": [
-        22,
         22,
         22,
         22,
@@ -2182,7 +2181,8 @@
         32,
         38,
         39,
-        33
+        33,
+        31
       ],
       "forecastKey": "Kapit"
     },
@@ -2192,11 +2192,10 @@
       "state": "Sarawak",
       "lat": 2.314322,
       "lon": 111.831933,
-      "api": 46,
+      "api": 40,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-24T03:00:00",
+      "readingTime": "2026-12-24T08:00:00",
       "history": [
-        37,
         33,
         34,
         33,
@@ -2219,7 +2218,8 @@
         43,
         45,
         48,
-        46
+        46,
+        40
       ],
       "forecastKey": "Sibu"
     },
@@ -2229,11 +2229,10 @@
       "state": "Sarawak",
       "lat": 2.132909,
       "lon": 111.522885,
-      "api": 42,
+      "api": 38,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-24T03:00:00",
+      "readingTime": "2026-12-24T08:00:00",
       "history": [
-        23,
         21,
         19,
         19,
@@ -2256,7 +2255,8 @@
         44,
         46,
         44,
-        42
+        42,
+        38
       ],
       "forecastKey": "Sarikei"
     },
@@ -2268,9 +2268,8 @@
       "lon": 111.464871,
       "api": 52,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-24T03:00:00",
+      "readingTime": "2026-12-24T08:00:00",
       "history": [
-        32,
         29,
         30,
         34,
@@ -2293,6 +2292,7 @@
         47,
         51,
         53,
+        52,
         52
       ],
       "forecastKey": "Sri Aman"
@@ -2303,11 +2303,10 @@
       "state": "Sarawak",
       "lat": 1.454806,
       "lon": 110.491506,
-      "api": 33,
+      "api": 38,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-24T03:00:00",
+      "readingTime": "2026-12-24T08:00:00",
       "history": [
-        21,
         22,
         24,
         25,
@@ -2330,7 +2329,8 @@
         29,
         28,
         30,
-        33
+        33,
+        38
       ],
       "forecastKey": "Samarahan"
     },
@@ -2340,11 +2340,10 @@
       "state": "Sarawak",
       "lat": 1.562167,
       "lon": 110.388916,
-      "api": 38,
+      "api": 36,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-24T03:00:00",
+      "readingTime": "2026-12-24T08:00:00",
       "history": [
-        30,
         31,
         30,
         30,
@@ -2367,7 +2366,8 @@
         41,
         35,
         32,
-        38
+        38,
+        36
       ],
       "forecastKey": "Kuching"
     },
@@ -2377,11 +2377,10 @@
       "state": "Johor",
       "lat": 2.295748,
       "lon": 102.571313,
-      "api": 28,
+      "api": 29,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-24T03:00:00",
+      "readingTime": "2026-12-24T08:00:00",
       "history": [
-        30,
         31,
         34,
         32,
@@ -2404,7 +2403,8 @@
         35,
         31,
         28,
-        28
+        28,
+        29
       ],
       "forecastKey": "Tangkak"
     },
@@ -2414,11 +2414,10 @@
       "state": "Selangor",
       "lat": 2.978644,
       "lon": 101.490107,
-      "api": 100,
+      "api": 117,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-24T03:00:00",
+      "readingTime": "2026-12-24T08:00:00",
       "history": [
-        89,
         95,
         148,
         152,
@@ -2441,7 +2440,8 @@
         99,
         94,
         96,
-        100
+        100,
+        117
       ],
       "forecastKey": "Selangor"
     },
@@ -2451,11 +2451,10 @@
       "state": "Sarawak",
       "lat": 1.17247,
       "lon": 110.56807,
-      "api": 43,
+      "api": 44,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-24T03:00:00",
+      "readingTime": "2026-12-24T08:00:00",
       "history": [
-        57,
         58,
         58,
         59,
@@ -2478,7 +2477,8 @@
         43,
         48,
         43,
-        43
+        43,
+        44
       ],
       "forecastKey": "Sarawak"
     },
@@ -2488,11 +2488,10 @@
       "state": "Sabah",
       "lat": 6.097122,
       "lon": 116.166392,
-      "api": 173,
+      "api": 170,
       "pollutant": "PM2.5",
-      "readingTime": "2026-12-24T03:00:00",
+      "readingTime": "2026-12-24T08:00:00",
       "history": [
-        163,
         153,
         152,
         141,
@@ -2515,7 +2514,8 @@
         158,
         166,
         166,
-        173
+        173,
+        170
       ],
       "forecastKey": "Sabah"
     }
@@ -2527,24 +2527,14 @@
       "id": "Tn179",
       "days": [
         {
-          "date": "2026-12-23",
-          "morning": "Tiada Hujan",
-          "afternoon": "Tiada Hujan",
-          "night": "Tiada Hujan",
-          "summary": "Tiada Hujan",
-          "summary_when": "Sepanjang Hari",
-          "min": 26,
-          "max": 33
-        },
-        {
           "date": "2026-12-24",
           "morning": "Tiada Hujan",
-          "afternoon": "Tiada Hujan",
+          "afternoon": "Ribut petir",
           "night": "Tiada Hujan",
-          "summary": "Tiada Hujan",
-          "summary_when": "Sepanjang Hari",
+          "summary": "Ribut petir",
+          "summary_when": "Petang",
           "min": 26,
-          "max": 33
+          "max": 35
         },
         {
           "date": "2026-12-25",
@@ -2560,9 +2550,9 @@
           "date": "2026-12-26",
           "morning": "Tiada Hujan",
           "afternoon": "Ribut petir",
-          "night": "Tiada Hujan",
+          "night": "Ribut petir",
           "summary": "Ribut petir",
-          "summary_when": "Petang",
+          "summary_when": "Petang dan Malam",
           "min": 26,
           "max": 33
         },
@@ -2589,10 +2579,20 @@
         {
           "date": "2026-12-29",
           "morning": "Tiada Hujan",
-          "afternoon": "Tiada Hujan",
+          "afternoon": "Ribut petir",
           "night": "Tiada Hujan",
-          "summary": "Tiada Hujan",
-          "summary_when": "Sepanjang Hari",
+          "summary": "Ribut petir",
+          "summary_when": "Petang",
+          "min": 26,
+          "max": 33
+        },
+        {
+          "date": "2026-12-30",
+          "morning": "Tiada Hujan",
+          "afternoon": "Ribut petir",
+          "night": "Tiada Hujan",
+          "summary": "Ribut petir",
+          "summary_when": "Petang",
           "min": 26,
           "max": 33
         }
@@ -2604,16 +2604,6 @@
       "id": "Ds001",
       "days": [
         {
-          "date": "2026-12-23",
-          "morning": "Tiada Hujan",
-          "afternoon": "Tiada Hujan",
-          "night": "Tiada Hujan",
-          "summary": "Tiada Hujan",
-          "summary_when": "Sepanjang Hari",
-          "min": 25,
-          "max": 33
-        },
-        {
           "date": "2026-12-24",
           "morning": "Tiada Hujan",
           "afternoon": "Tiada Hujan",
@@ -2631,7 +2621,7 @@
           "summary": "Ribut petir di beberapa tempat",
           "summary_when": "Petang",
           "min": 25,
-          "max": 34
+          "max": 33
         },
         {
           "date": "2026-12-26",
@@ -2665,6 +2655,16 @@
         },
         {
           "date": "2026-12-29",
+          "morning": "Tiada Hujan",
+          "afternoon": "Tiada Hujan",
+          "night": "Tiada Hujan",
+          "summary": "Tiada Hujan",
+          "summary_when": "Sepanjang Hari",
+          "min": 25,
+          "max": 34
+        },
+        {
+          "date": "2026-12-30",
           "morning": "Tiada Hujan",
           "afternoon": "Tiada Hujan",
           "night": "Tiada Hujan",
@@ -2681,24 +2681,14 @@
       "id": "St002",
       "days": [
         {
-          "date": "2026-12-23",
-          "morning": "Tiada Hujan",
-          "afternoon": "Ribut petir di beberapa tempat",
-          "night": "Ribut petir di beberapa tempat di kawasan pedalaman",
-          "summary": "Ribut petir di beberapa tempat",
-          "summary_when": "Petang dan Malam",
-          "min": 25,
-          "max": 32
-        },
-        {
           "date": "2026-12-24",
           "morning": "Tiada Hujan",
-          "afternoon": "Ribut petir di beberapa tempat",
+          "afternoon": "Ribut petir di beberapa tempat di kawasan pedalaman",
           "night": "Ribut petir di beberapa tempat di kawasan pedalaman",
-          "summary": "Ribut petir di beberapa tempat",
+          "summary": "Ribut petir di beberapa tempat di kawasan pedalaman",
           "summary_when": "Petang dan Malam",
           "min": 25,
-          "max": 32
+          "max": 35
         },
         {
           "date": "2026-12-25",
@@ -2743,10 +2733,20 @@
         {
           "date": "2026-12-29",
           "morning": "Tiada Hujan",
-          "afternoon": "Ribut petir di beberapa tempat di kawasan pedalaman",
-          "night": "Tiada Hujan",
-          "summary": "Ribut petir di beberapa tempat di kawasan pedalaman",
-          "summary_when": "Petang",
+          "afternoon": "Ribut petir di beberapa tempat",
+          "night": "Ribut petir di beberapa tempat",
+          "summary": "Ribut petir di beberapa tempat",
+          "summary_when": "Petang dan Malam",
+          "min": 25,
+          "max": 35
+        },
+        {
+          "date": "2026-12-30",
+          "morning": "Tiada Hujan",
+          "afternoon": "Ribut petir di beberapa tempat",
+          "night": "Ribut petir di beberapa tempat",
+          "summary": "Ribut petir di beberapa tempat",
+          "summary_when": "Petang dan Malam",
           "min": 25,
           "max": 35
         }
@@ -2758,16 +2758,6 @@
       "id": "Tn008",
       "days": [
         {
-          "date": "2026-12-23",
-          "morning": "Tiada Hujan",
-          "afternoon": "Ribut petir",
-          "night": "Ribut petir",
-          "summary": "Ribut petir",
-          "summary_when": "Petang dan Malam",
-          "min": 25,
-          "max": 33
-        },
-        {
           "date": "2026-12-24",
           "morning": "Tiada Hujan",
           "afternoon": "Ribut petir",
@@ -2775,7 +2765,7 @@
           "summary": "Ribut petir",
           "summary_when": "Petang dan Malam",
           "min": 25,
-          "max": 33
+          "max": 35
         },
         {
           "date": "2026-12-25",
@@ -2821,9 +2811,19 @@
           "date": "2026-12-29",
           "morning": "Tiada Hujan",
           "afternoon": "Ribut petir",
-          "night": "Tiada Hujan",
+          "night": "Ribut petir",
           "summary": "Ribut petir",
-          "summary_when": "Petang",
+          "summary_when": "Petang dan Malam",
+          "min": 25,
+          "max": 33
+        },
+        {
+          "date": "2026-12-30",
+          "morning": "Tiada Hujan",
+          "afternoon": "Ribut petir",
+          "night": "Ribut petir",
+          "summary": "Ribut petir",
+          "summary_when": "Petang dan Malam",
           "min": 25,
           "max": 33
         }
@@ -2835,24 +2835,14 @@
       "id": "St003",
       "days": [
         {
-          "date": "2026-12-23",
-          "morning": "Tiada Hujan",
-          "afternoon": "Ribut petir di kebanyakan tempat",
-          "night": "Ribut petir di beberapa tempat",
-          "summary": "Ribut petir di kebanyakan tempat",
-          "summary_when": "Petang dan Malam",
-          "min": 25,
-          "max": 32
-        },
-        {
           "date": "2026-12-24",
           "morning": "Tiada Hujan",
-          "afternoon": "Ribut petir di kebanyakan tempat",
+          "afternoon": "Ribut petir di beberapa tempat",
           "night": "Ribut petir di beberapa tempat",
-          "summary": "Ribut petir di kebanyakan tempat",
+          "summary": "Ribut petir di beberapa tempat",
           "summary_when": "Petang dan Malam",
           "min": 25,
-          "max": 32
+          "max": 34
         },
         {
           "date": "2026-12-25",
@@ -2898,9 +2888,19 @@
           "date": "2026-12-29",
           "morning": "Tiada Hujan",
           "afternoon": "Ribut petir di beberapa tempat",
-          "night": "Tiada Hujan",
+          "night": "Ribut petir di beberapa tempat",
           "summary": "Ribut petir di beberapa tempat",
-          "summary_when": "Petang",
+          "summary_when": "Petang dan Malam",
+          "min": 25,
+          "max": 34
+        },
+        {
+          "date": "2026-12-30",
+          "morning": "Tiada Hujan",
+          "afternoon": "Ribut petir di beberapa tempat",
+          "night": "Ribut petir di beberapa tempat",
+          "summary": "Ribut petir di beberapa tempat",
+          "summary_when": "Petang dan Malam",
           "min": 25,
           "max": 34
         }
@@ -2912,22 +2912,12 @@
       "id": "Tn009",
       "days": [
         {
-          "date": "2026-12-23",
-          "morning": "Tiada Hujan",
-          "afternoon": "Ribut petir",
-          "night": "Ribut petir",
-          "summary": "Ribut petir",
-          "summary_when": "Petang dan Malam",
-          "min": 25,
-          "max": 33
-        },
-        {
           "date": "2026-12-24",
           "morning": "Tiada Hujan",
-          "afternoon": "Ribut petir",
+          "afternoon": "Tiada Hujan",
           "night": "Ribut petir",
           "summary": "Ribut petir",
-          "summary_when": "Petang dan Malam",
+          "summary_when": "Malam",
           "min": 25,
           "max": 33
         },
@@ -2975,9 +2965,19 @@
           "date": "2026-12-29",
           "morning": "Tiada Hujan",
           "afternoon": "Ribut petir",
-          "night": "Tiada Hujan",
+          "night": "Ribut petir",
           "summary": "Ribut petir",
-          "summary_when": "Petang",
+          "summary_when": "Petang dan Malam",
+          "min": 25,
+          "max": 33
+        },
+        {
+          "date": "2026-12-30",
+          "morning": "Tiada Hujan",
+          "afternoon": "Ribut petir",
+          "night": "Ribut petir",
+          "summary": "Ribut petir",
+          "summary_when": "Petang dan Malam",
           "min": 25,
           "max": 33
         }
@@ -2989,16 +2989,6 @@
       "id": "Tn029",
       "days": [
         {
-          "date": "2026-12-23",
-          "morning": "Hujan",
-          "afternoon": "Ribut petir",
-          "night": "Hujan",
-          "summary": "Ribut petir",
-          "summary_when": "Sepanjang Hari",
-          "min": 23,
-          "max": 33
-        },
-        {
           "date": "2026-12-24",
           "morning": "Tiada Hujan",
           "afternoon": "Ribut petir",
@@ -3050,6 +3040,16 @@
         },
         {
           "date": "2026-12-29",
+          "morning": "Tiada Hujan",
+          "afternoon": "Ribut petir",
+          "night": "Hujan",
+          "summary": "Ribut petir",
+          "summary_when": "Petang dan Malam",
+          "min": 23,
+          "max": 33
+        },
+        {
+          "date": "2026-12-30",
           "morning": "Tiada Hujan",
           "afternoon": "Ribut petir",
           "night": "Hujan",
@@ -3066,16 +3066,6 @@
       "id": "St004",
       "days": [
         {
-          "date": "2026-12-23",
-          "morning": "Hujan di beberapa tempat di kawasan pedalaman",
-          "afternoon": "Ribut petir di beberapa tempat di kawasan pedalaman",
-          "night": "Hujan di beberapa tempat di kawasan pedalaman",
-          "summary": "Ribut petir di beberapa tempat di kawasan pedalaman",
-          "summary_when": "Sepanjang Hari",
-          "min": 23,
-          "max": 33
-        },
-        {
           "date": "2026-12-24",
           "morning": "Tiada Hujan",
           "afternoon": "Ribut petir di beberapa tempat di kawasan pedalaman",
@@ -3134,6 +3124,16 @@
           "summary_when": "Petang dan Malam",
           "min": 23,
           "max": 33
+        },
+        {
+          "date": "2026-12-30",
+          "morning": "Tiada Hujan",
+          "afternoon": "Ribut petir di beberapa tempat di kawasan pedalaman",
+          "night": "Hujan di beberapa tempat di kawasan pedalaman",
+          "summary": "Ribut petir di beberapa tempat di kawasan pedalaman",
+          "summary_when": "Petang dan Malam",
+          "min": 23,
+          "max": 33
         }
       ]
     },
@@ -3142,16 +3142,6 @@
       "type": "St",
       "id": "St009",
       "days": [
-        {
-          "date": "2026-12-23",
-          "morning": "Hujan di kebanyakan tempat",
-          "afternoon": "Ribut petir di beberapa tempat",
-          "night": "Hujan di beberapa tempat",
-          "summary": "Ribut petir di beberapa tempat",
-          "summary_when": "Sepanjang Hari",
-          "min": 24,
-          "max": 33
-        },
         {
           "date": "2026-12-24",
           "morning": "Tiada Hujan",
@@ -3211,6 +3201,16 @@
           "summary_when": "Petang",
           "min": 24,
           "max": 33
+        },
+        {
+          "date": "2026-12-30",
+          "morning": "Tiada Hujan",
+          "afternoon": "Ribut petir di beberapa tempat",
+          "night": "Tiada Hujan",
+          "summary": "Ribut petir di beberapa tempat",
+          "summary_when": "Petang",
+          "min": 24,
+          "max": 33
         }
       ]
     },
@@ -3219,16 +3219,6 @@
       "type": "Tn",
       "id": "Tn086",
       "days": [
-        {
-          "date": "2026-12-23",
-          "morning": "Hujan",
-          "afternoon": "Ribut petir",
-          "night": "Hujan",
-          "summary": "Ribut petir",
-          "summary_when": "Sepanjang Hari",
-          "min": 24,
-          "max": 33
-        },
         {
           "date": "2026-12-24",
           "morning": "Tiada Hujan",
@@ -3288,6 +3278,16 @@
           "summary_when": "Petang",
           "min": 24,
           "max": 33
+        },
+        {
+          "date": "2026-12-30",
+          "morning": "Tiada Hujan",
+          "afternoon": "Ribut petir",
+          "night": "Tiada Hujan",
+          "summary": "Ribut petir",
+          "summary_when": "Petang",
+          "min": 24,
+          "max": 33
         }
       ]
     },
@@ -3296,16 +3296,6 @@
       "type": "Ds",
       "id": "Ds062",
       "days": [
-        {
-          "date": "2026-12-23",
-          "morning": "Ribut petir di kebanyakan tempat",
-          "afternoon": "Ribut petir di beberapa tempat",
-          "night": "Hujan di beberapa tempat",
-          "summary": "Ribut petir di kebanyakan tempat",
-          "summary_when": "Sepanjang Hari",
-          "min": 24,
-          "max": 33
-        },
         {
           "date": "2026-12-24",
           "morning": "Tiada Hujan",
@@ -3358,6 +3348,16 @@
         },
         {
           "date": "2026-12-29",
+          "morning": "Tiada Hujan",
+          "afternoon": "Ribut petir di beberapa tempat",
+          "night": "Tiada Hujan",
+          "summary": "Ribut petir di beberapa tempat",
+          "summary_when": "Petang",
+          "min": 24,
+          "max": 33
+        },
+        {
+          "date": "2026-12-30",
           "morning": "Tiada Hujan",
           "afternoon": "Ribut petir di beberapa tempat",
           "night": "Tiada Hujan",
@@ -3374,16 +3374,6 @@
       "id": "Ds049",
       "days": [
         {
-          "date": "2026-12-23",
-          "morning": "Ribut petir di beberapa tempat",
-          "afternoon": "Ribut petir di beberapa tempat",
-          "night": "Hujan di beberapa tempat",
-          "summary": "Ribut petir di beberapa tempat",
-          "summary_when": "Sepanjang Hari",
-          "min": 24,
-          "max": 33
-        },
-        {
           "date": "2026-12-24",
           "morning": "Tiada Hujan",
           "afternoon": "Ribut petir di beberapa tempat",
@@ -3435,6 +3425,16 @@
         },
         {
           "date": "2026-12-29",
+          "morning": "Hujan di beberapa tempat",
+          "afternoon": "Ribut petir di kebanyakan tempat",
+          "night": "Hujan di beberapa tempat",
+          "summary": "Ribut petir di kebanyakan tempat",
+          "summary_when": "Sepanjang Hari",
+          "min": 24,
+          "max": 33
+        },
+        {
+          "date": "2026-12-30",
           "morning": "Hujan di beberapa tempat",
           "afternoon": "Ribut petir di kebanyakan tempat",
           "night": "Hujan di beberapa tempat",
@@ -3451,16 +3451,6 @@
       "id": "Tn076",
       "days": [
         {
-          "date": "2026-12-23",
-          "morning": "Hujan",
-          "afternoon": "Ribut petir",
-          "night": "Hujan",
-          "summary": "Ribut petir",
-          "summary_when": "Sepanjang Hari",
-          "min": 24,
-          "max": 33
-        },
-        {
           "date": "2026-12-24",
           "morning": "Tiada Hujan",
           "afternoon": "Ribut petir",
@@ -3512,6 +3502,16 @@
         },
         {
           "date": "2026-12-29",
+          "morning": "Tiada Hujan",
+          "afternoon": "Ribut petir",
+          "night": "Tiada Hujan",
+          "summary": "Ribut petir",
+          "summary_when": "Petang",
+          "min": 24,
+          "max": 33
+        },
+        {
+          "date": "2026-12-30",
           "morning": "Tiada Hujan",
           "afternoon": "Ribut petir",
           "night": "Tiada Hujan",
@@ -3528,16 +3528,6 @@
       "id": "Tn070",
       "days": [
         {
-          "date": "2026-12-23",
-          "morning": "Hujan",
-          "afternoon": "Ribut petir",
-          "night": "Hujan",
-          "summary": "Ribut petir",
-          "summary_when": "Sepanjang Hari",
-          "min": 24,
-          "max": 33
-        },
-        {
           "date": "2026-12-24",
           "morning": "Tiada Hujan",
           "afternoon": "Ribut petir",
@@ -3589,6 +3579,16 @@
         },
         {
           "date": "2026-12-29",
+          "morning": "Tiada Hujan",
+          "afternoon": "Ribut petir",
+          "night": "Tiada Hujan",
+          "summary": "Ribut petir",
+          "summary_when": "Petang",
+          "min": 24,
+          "max": 33
+        },
+        {
+          "date": "2026-12-30",
           "morning": "Tiada Hujan",
           "afternoon": "Ribut petir",
           "night": "Tiada Hujan",
@@ -3605,16 +3605,6 @@
       "id": "Ds054",
       "days": [
         {
-          "date": "2026-12-23",
-          "morning": "Ribut petir di beberapa tempat",
-          "afternoon": "Ribut petir di beberapa tempat",
-          "night": "Hujan di beberapa tempat",
-          "summary": "Ribut petir di beberapa tempat",
-          "summary_when": "Sepanjang Hari",
-          "min": 24,
-          "max": 33
-        },
-        {
           "date": "2026-12-24",
           "morning": "Tiada Hujan",
           "afternoon": "Ribut petir di kebanyakan tempat",
@@ -3673,6 +3663,16 @@
           "summary_when": "Sepanjang Hari",
           "min": 24,
           "max": 33
+        },
+        {
+          "date": "2026-12-30",
+          "morning": "Hujan di beberapa tempat",
+          "afternoon": "Ribut petir di kebanyakan tempat",
+          "night": "Hujan di beberapa tempat",
+          "summary": "Ribut petir di kebanyakan tempat",
+          "summary_when": "Sepanjang Hari",
+          "min": 24,
+          "max": 33
         }
       ]
     },
@@ -3681,16 +3681,6 @@
       "type": "Tn",
       "id": "Tn084",
       "days": [
-        {
-          "date": "2026-12-23",
-          "morning": "Hujan",
-          "afternoon": "Ribut petir",
-          "night": "Hujan",
-          "summary": "Ribut petir",
-          "summary_when": "Sepanjang Hari",
-          "min": 24,
-          "max": 33
-        },
         {
           "date": "2026-12-24",
           "morning": "Tiada Hujan",
@@ -3750,6 +3740,16 @@
           "summary_when": "Petang dan Malam",
           "min": 24,
           "max": 33
+        },
+        {
+          "date": "2026-12-30",
+          "morning": "Tiada Hujan",
+          "afternoon": "Ribut petir",
+          "night": "Hujan",
+          "summary": "Ribut petir",
+          "summary_when": "Petang dan Malam",
+          "min": 24,
+          "max": 33
         }
       ]
     },
@@ -3758,16 +3758,6 @@
       "type": "Tn",
       "id": "Tn096",
       "days": [
-        {
-          "date": "2026-12-23",
-          "morning": "Hujan",
-          "afternoon": "Ribut petir",
-          "night": "Hujan",
-          "summary": "Ribut petir",
-          "summary_when": "Sepanjang Hari",
-          "min": 24,
-          "max": 32
-        },
         {
           "date": "2026-12-24",
           "morning": "Tiada Hujan",
@@ -3827,6 +3817,16 @@
           "summary_when": "Petang",
           "min": 24,
           "max": 33
+        },
+        {
+          "date": "2026-12-30",
+          "morning": "Tiada Hujan",
+          "afternoon": "Ribut petir",
+          "night": "Tiada Hujan",
+          "summary": "Ribut petir",
+          "summary_when": "Petang",
+          "min": 24,
+          "max": 33
         }
       ]
     },
@@ -3835,16 +3835,6 @@
       "type": "Ds",
       "id": "Ds068",
       "days": [
-        {
-          "date": "2026-12-23",
-          "morning": "Hujan di kebanyakan tempat",
-          "afternoon": "Ribut petir di beberapa tempat",
-          "night": "Hujan di beberapa tempat",
-          "summary": "Ribut petir di beberapa tempat",
-          "summary_when": "Sepanjang Hari",
-          "min": 24,
-          "max": 32
-        },
         {
           "date": "2026-12-24",
           "morning": "Tiada Hujan",
@@ -3904,6 +3894,16 @@
           "summary_when": "Petang",
           "min": 24,
           "max": 33
+        },
+        {
+          "date": "2026-12-30",
+          "morning": "Tiada Hujan",
+          "afternoon": "Ribut petir di beberapa tempat",
+          "night": "Tiada Hujan",
+          "summary": "Ribut petir di beberapa tempat",
+          "summary_when": "Petang",
+          "min": 24,
+          "max": 33
         }
       ]
     },
@@ -3912,16 +3912,6 @@
       "type": "Ds",
       "id": "Ds070",
       "days": [
-        {
-          "date": "2026-12-23",
-          "morning": "Ribut petir di beberapa tempat",
-          "afternoon": "Ribut petir di beberapa tempat",
-          "night": "Hujan di beberapa tempat",
-          "summary": "Ribut petir di beberapa tempat",
-          "summary_when": "Sepanjang Hari",
-          "min": 24,
-          "max": 32
-        },
         {
           "date": "2026-12-24",
           "morning": "Tiada Hujan",
@@ -3981,6 +3971,16 @@
           "summary_when": "Petang dan Malam",
           "min": 24,
           "max": 33
+        },
+        {
+          "date": "2026-12-30",
+          "morning": "Tiada Hujan",
+          "afternoon": "Ribut petir di beberapa tempat",
+          "night": "Hujan di beberapa tempat",
+          "summary": "Ribut petir di beberapa tempat",
+          "summary_when": "Petang dan Malam",
+          "min": 24,
+          "max": 33
         }
       ]
     },
@@ -3989,16 +3989,6 @@
       "type": "Ds",
       "id": "Ds075",
       "days": [
-        {
-          "date": "2026-12-23",
-          "morning": "Hujan di beberapa tempat",
-          "afternoon": "Ribut petir di beberapa tempat",
-          "night": "Hujan di beberapa tempat",
-          "summary": "Ribut petir di beberapa tempat",
-          "summary_when": "Sepanjang Hari",
-          "min": 24,
-          "max": 31
-        },
         {
           "date": "2026-12-24",
           "morning": "Tiada Hujan",
@@ -4058,6 +4048,16 @@
           "summary_when": "Petang",
           "min": 24,
           "max": 32
+        },
+        {
+          "date": "2026-12-30",
+          "morning": "Tiada Hujan",
+          "afternoon": "Ribut petir di beberapa tempat",
+          "night": "Tiada Hujan",
+          "summary": "Ribut petir di beberapa tempat",
+          "summary_when": "Petang",
+          "min": 24,
+          "max": 32
         }
       ]
     },
@@ -4066,16 +4066,6 @@
       "type": "St",
       "id": "St012",
       "days": [
-        {
-          "date": "2026-12-23",
-          "morning": "Ribut petir di beberapa tempat",
-          "afternoon": "Ribut petir di beberapa tempat",
-          "night": "Hujan di beberapa tempat di kawasan pantai",
-          "summary": "Ribut petir di beberapa tempat",
-          "summary_when": "Sepanjang Hari",
-          "min": 24,
-          "max": 31
-        },
         {
           "date": "2026-12-24",
           "morning": "Tiada Hujan",
@@ -4088,11 +4078,11 @@
         },
         {
           "date": "2026-12-25",
-          "morning": "Hujan di beberapa tempat",
+          "morning": "Tiada Hujan",
           "afternoon": "Ribut petir di beberapa tempat",
           "night": "Tiada Hujan",
           "summary": "Ribut petir di beberapa tempat",
-          "summary_when": "Pagi dan Petang",
+          "summary_when": "Petang",
           "min": 24,
           "max": 31
         },
@@ -4135,6 +4125,16 @@
           "summary_when": "Petang",
           "min": 24,
           "max": 32
+        },
+        {
+          "date": "2026-12-30",
+          "morning": "Tiada Hujan",
+          "afternoon": "Ribut petir di beberapa tempat di kawasan pedalaman",
+          "night": "Tiada Hujan",
+          "summary": "Ribut petir di beberapa tempat di kawasan pedalaman",
+          "summary_when": "Petang",
+          "min": 24,
+          "max": 32
         }
       ]
     },
@@ -4143,16 +4143,6 @@
       "type": "Tn",
       "id": "Tn119",
       "days": [
-        {
-          "date": "2026-12-23",
-          "morning": "Ribut petir",
-          "afternoon": "Ribut petir",
-          "night": "Tiada Hujan",
-          "summary": "Ribut petir",
-          "summary_when": "Pagi dan Petang",
-          "min": 24,
-          "max": 31
-        },
         {
           "date": "2026-12-24",
           "morning": "Tiada Hujan",
@@ -4205,6 +4195,16 @@
         },
         {
           "date": "2026-12-29",
+          "morning": "Tiada Hujan",
+          "afternoon": "Tiada Hujan",
+          "night": "Tiada Hujan",
+          "summary": "Tiada Hujan",
+          "summary_when": "Sepanjang Hari",
+          "min": 24,
+          "max": 32
+        },
+        {
+          "date": "2026-12-30",
           "morning": "Tiada Hujan",
           "afternoon": "Tiada Hujan",
           "night": "Tiada Hujan",
@@ -4221,22 +4221,12 @@
       "id": "Ds082",
       "days": [
         {
-          "date": "2026-12-23",
-          "morning": "Ribut petir di beberapa tempat",
-          "afternoon": "Ribut petir di beberapa tempat",
-          "night": "Tiada Hujan",
-          "summary": "Ribut petir di beberapa tempat",
-          "summary_when": "Pagi dan Petang",
-          "min": 24,
-          "max": 33
-        },
-        {
           "date": "2026-12-24",
           "morning": "Tiada Hujan",
           "afternoon": "Ribut petir di beberapa tempat",
-          "night": "Tiada Hujan",
+          "night": "Ribut petir di kebanyakan tempat",
           "summary": "Ribut petir di beberapa tempat",
-          "summary_when": "Petang",
+          "summary_when": "Petang dan Malam",
           "min": 24,
           "max": 33
         },
@@ -4272,7 +4262,7 @@
         },
         {
           "date": "2026-12-28",
-          "morning": "Hujan di kebanyakan tempat",
+          "morning": "Hujan di beberapa tempat",
           "afternoon": "Ribut petir di beberapa tempat",
           "night": "Tiada Hujan",
           "summary": "Ribut petir di beberapa tempat",
@@ -4282,11 +4272,21 @@
         },
         {
           "date": "2026-12-29",
-          "morning": "Hujan di kebanyakan tempat",
+          "morning": "Tiada Hujan",
           "afternoon": "Ribut petir di beberapa tempat",
-          "night": "Tiada Hujan",
+          "night": "Ribut petir di beberapa tempat",
           "summary": "Ribut petir di beberapa tempat",
-          "summary_when": "Pagi dan Petang",
+          "summary_when": "Petang dan Malam",
+          "min": 24,
+          "max": 33
+        },
+        {
+          "date": "2026-12-30",
+          "morning": "Tiada Hujan",
+          "afternoon": "Ribut petir di beberapa tempat",
+          "night": "Ribut petir di beberapa tempat",
+          "summary": "Ribut petir di beberapa tempat",
+          "summary_when": "Petang dan Malam",
           "min": 24,
           "max": 33
         }
@@ -4298,22 +4298,12 @@
       "id": "Ds084",
       "days": [
         {
-          "date": "2026-12-23",
+          "date": "2026-12-24",
           "morning": "Tiada Hujan",
           "afternoon": "Ribut petir di beberapa tempat",
           "night": "Ribut petir di beberapa tempat",
           "summary": "Ribut petir di beberapa tempat",
           "summary_when": "Petang dan Malam",
-          "min": 24,
-          "max": 33
-        },
-        {
-          "date": "2026-12-24",
-          "morning": "Ribut petir di beberapa tempat",
-          "afternoon": "Ribut petir di beberapa tempat",
-          "night": "Tiada Hujan",
-          "summary": "Ribut petir di beberapa tempat",
-          "summary_when": "Pagi dan Petang",
           "min": 24,
           "max": 33
         },
@@ -4349,21 +4339,31 @@
         },
         {
           "date": "2026-12-28",
-          "morning": "Hujan menyeluruh",
+          "morning": "Tiada Hujan",
           "afternoon": "Ribut petir di beberapa tempat",
           "night": "Tiada Hujan",
           "summary": "Ribut petir di beberapa tempat",
-          "summary_when": "Pagi dan Petang",
+          "summary_when": "Petang",
           "min": 24,
           "max": 33
         },
         {
           "date": "2026-12-29",
-          "morning": "Hujan menyeluruh",
+          "morning": "Tiada Hujan",
           "afternoon": "Ribut petir di beberapa tempat",
           "night": "Tiada Hujan",
           "summary": "Ribut petir di beberapa tempat",
-          "summary_when": "Pagi dan Petang",
+          "summary_when": "Petang",
+          "min": 24,
+          "max": 33
+        },
+        {
+          "date": "2026-12-30",
+          "morning": "Tiada Hujan",
+          "afternoon": "Ribut petir di beberapa tempat",
+          "night": "Tiada Hujan",
+          "summary": "Ribut petir di beberapa tempat",
+          "summary_when": "Petang",
           "min": 24,
           "max": 33
         }
@@ -4375,22 +4375,12 @@
       "id": "Ds085",
       "days": [
         {
-          "date": "2026-12-23",
+          "date": "2026-12-24",
           "morning": "Tiada Hujan",
           "afternoon": "Ribut petir di beberapa tempat",
           "night": "Ribut petir di beberapa tempat",
           "summary": "Ribut petir di beberapa tempat",
           "summary_when": "Petang dan Malam",
-          "min": 24,
-          "max": 32
-        },
-        {
-          "date": "2026-12-24",
-          "morning": "Ribut petir di beberapa tempat",
-          "afternoon": "Ribut petir di beberapa tempat",
-          "night": "Tiada Hujan",
-          "summary": "Ribut petir di beberapa tempat",
-          "summary_when": "Pagi dan Petang",
           "min": 24,
           "max": 32
         },
@@ -4406,11 +4396,11 @@
         },
         {
           "date": "2026-12-26",
-          "morning": "Hujan di beberapa tempat",
+          "morning": "Hujan di kebanyakan tempat",
           "afternoon": "Ribut petir di beberapa tempat",
-          "night": "Tiada Hujan",
+          "night": "Ribut petir di beberapa tempat",
           "summary": "Ribut petir di beberapa tempat",
-          "summary_when": "Pagi dan Petang",
+          "summary_when": "Sepanjang Hari",
           "min": 24,
           "max": 32
         },
@@ -4426,7 +4416,7 @@
         },
         {
           "date": "2026-12-28",
-          "morning": "Hujan menyeluruh",
+          "morning": "Hujan di beberapa tempat",
           "afternoon": "Ribut petir di beberapa tempat",
           "night": "Ribut petir di beberapa tempat",
           "summary": "Ribut petir di beberapa tempat",
@@ -4436,11 +4426,21 @@
         },
         {
           "date": "2026-12-29",
-          "morning": "Hujan menyeluruh",
+          "morning": "Tiada Hujan",
           "afternoon": "Ribut petir di beberapa tempat",
           "night": "Ribut petir di beberapa tempat",
           "summary": "Ribut petir di beberapa tempat",
-          "summary_when": "Sepanjang Hari",
+          "summary_when": "Petang dan Malam",
+          "min": 24,
+          "max": 32
+        },
+        {
+          "date": "2026-12-30",
+          "morning": "Tiada Hujan",
+          "afternoon": "Ribut petir di beberapa tempat",
+          "night": "Ribut petir di beberapa tempat",
+          "summary": "Ribut petir di beberapa tempat",
+          "summary_when": "Petang dan Malam",
           "min": 24,
           "max": 32
         }
@@ -4452,20 +4452,10 @@
       "id": "St013",
       "days": [
         {
-          "date": "2026-12-23",
-          "morning": "Hujan di beberapa tempat di kawasan pedalaman",
-          "afternoon": "Ribut petir di beberapa tempat",
-          "night": "Ribut petir di beberapa tempat di kawasan pedalaman",
-          "summary": "Ribut petir di beberapa tempat",
-          "summary_when": "Sepanjang Hari",
-          "min": 24,
-          "max": 33
-        },
-        {
           "date": "2026-12-24",
           "morning": "Hujan di beberapa tempat",
           "afternoon": "Ribut petir di beberapa tempat",
-          "night": "Ribut petir di beberapa tempat di kawasan pedalaman",
+          "night": "Ribut petir di beberapa tempat",
           "summary": "Ribut petir di beberapa tempat",
           "summary_when": "Sepanjang Hari",
           "min": 24,
@@ -4475,7 +4465,7 @@
           "date": "2026-12-25",
           "morning": "Hujan di beberapa tempat",
           "afternoon": "Ribut petir di beberapa tempat",
-          "night": "Ribut petir di beberapa tempat di kawasan pedalaman",
+          "night": "Ribut petir di beberapa tempat",
           "summary": "Ribut petir di beberapa tempat",
           "summary_when": "Sepanjang Hari",
           "min": 24,
@@ -4483,13 +4473,13 @@
         },
         {
           "date": "2026-12-26",
-          "morning": "Hujan di beberapa tempat",
-          "afternoon": "Ribut petir di beberapa tempat",
-          "night": "Ribut petir di beberapa tempat",
-          "summary": "Ribut petir di beberapa tempat",
+          "morning": "Hujan di kebanyakan tempat",
+          "afternoon": "Ribut petir di kebanyakan tempat",
+          "night": "Ribut petir di kebanyakan tempat",
+          "summary": "Ribut petir di kebanyakan tempat",
           "summary_when": "Sepanjang Hari",
           "min": 24,
-          "max": 33
+          "max": 32
         },
         {
           "date": "2026-12-27",
@@ -4499,11 +4489,21 @@
           "summary": "Ribut petir di beberapa tempat",
           "summary_when": "Sepanjang Hari",
           "min": 24,
-          "max": 33
+          "max": 32
         },
         {
           "date": "2026-12-28",
-          "morning": "Hujan menyeluruh",
+          "morning": "Hujan di kebanyakan tempat",
+          "afternoon": "Ribut petir di beberapa tempat",
+          "night": "Ribut petir di beberapa tempat",
+          "summary": "Ribut petir di beberapa tempat",
+          "summary_when": "Sepanjang Hari",
+          "min": 24,
+          "max": 32
+        },
+        {
+          "date": "2026-12-29",
+          "morning": "Hujan di beberapa tempat di kawasan pantai",
           "afternoon": "Ribut petir di beberapa tempat",
           "night": "Ribut petir di beberapa tempat",
           "summary": "Ribut petir di beberapa tempat",
@@ -4512,12 +4512,12 @@
           "max": 33
         },
         {
-          "date": "2026-12-29",
-          "morning": "Hujan menyeluruh",
+          "date": "2026-12-30",
+          "morning": "Tiada Hujan",
           "afternoon": "Ribut petir di beberapa tempat",
           "night": "Ribut petir di beberapa tempat",
           "summary": "Ribut petir di beberapa tempat",
-          "summary_when": "Sepanjang Hari",
+          "summary_when": "Petang dan Malam",
           "min": 24,
           "max": 33
         }
@@ -4529,16 +4529,6 @@
       "id": "Tn140",
       "days": [
         {
-          "date": "2026-12-23",
-          "morning": "Tiada Hujan",
-          "afternoon": "Ribut petir",
-          "night": "Ribut petir",
-          "summary": "Ribut petir",
-          "summary_when": "Petang dan Malam",
-          "min": 24,
-          "max": 32
-        },
-        {
           "date": "2026-12-24",
           "morning": "Hujan",
           "afternoon": "Ribut petir",
@@ -4560,11 +4550,11 @@
         },
         {
           "date": "2026-12-26",
-          "morning": "Tiada Hujan",
+          "morning": "Hujan",
           "afternoon": "Ribut petir",
-          "night": "Tiada Hujan",
+          "night": "Ribut petir",
           "summary": "Ribut petir",
-          "summary_when": "Petang",
+          "summary_when": "Sepanjang Hari",
           "min": 24,
           "max": 32
         },
@@ -4590,11 +4580,21 @@
         },
         {
           "date": "2026-12-29",
-          "morning": "Hujan",
+          "morning": "Tiada Hujan",
           "afternoon": "Ribut petir",
           "night": "Tiada Hujan",
           "summary": "Ribut petir",
-          "summary_when": "Pagi dan Petang",
+          "summary_when": "Petang",
+          "min": 24,
+          "max": 32
+        },
+        {
+          "date": "2026-12-30",
+          "morning": "Tiada Hujan",
+          "afternoon": "Ribut petir",
+          "night": "Ribut petir",
+          "summary": "Ribut petir",
+          "summary_when": "Petang dan Malam",
           "min": 24,
           "max": 32
         }
@@ -4606,16 +4606,6 @@
       "id": "Ds089",
       "days": [
         {
-          "date": "2026-12-23",
-          "morning": "Hujan di beberapa tempat",
-          "afternoon": "Ribut petir di kebanyakan tempat",
-          "night": "Ribut petir di beberapa tempat",
-          "summary": "Ribut petir di kebanyakan tempat",
-          "summary_when": "Sepanjang Hari",
-          "min": 24,
-          "max": 31
-        },
-        {
           "date": "2026-12-24",
           "morning": "Hujan di beberapa tempat",
           "afternoon": "Ribut petir di kebanyakan tempat",
@@ -4637,13 +4627,13 @@
         },
         {
           "date": "2026-12-26",
-          "morning": "Hujan di kebanyakan tempat",
-          "afternoon": "Ribut petir di beberapa tempat",
-          "night": "Ribut petir di beberapa tempat",
-          "summary": "Ribut petir di beberapa tempat",
+          "morning": "Hujan menyeluruh",
+          "afternoon": "Ribut petir menyeluruh",
+          "night": "Ribut petir menyeluruh",
+          "summary": "Ribut petir menyeluruh",
           "summary_when": "Sepanjang Hari",
           "min": 24,
-          "max": 31
+          "max": 30
         },
         {
           "date": "2026-12-27",
@@ -4653,7 +4643,7 @@
           "summary": "Ribut petir di beberapa tempat",
           "summary_when": "Sepanjang Hari",
           "min": 24,
-          "max": 31
+          "max": 30
         },
         {
           "date": "2026-12-28",
@@ -4663,15 +4653,25 @@
           "summary": "Ribut petir di beberapa tempat",
           "summary_when": "Sepanjang Hari",
           "min": 24,
-          "max": 31
+          "max": 30
         },
         {
           "date": "2026-12-29",
-          "morning": "Hujan menyeluruh",
+          "morning": "Hujan di beberapa tempat",
           "afternoon": "Ribut petir di beberapa tempat",
-          "night": "Ribut petir di kebanyakan tempat",
+          "night": "Ribut petir di beberapa tempat",
           "summary": "Ribut petir di beberapa tempat",
           "summary_when": "Sepanjang Hari",
+          "min": 24,
+          "max": 31
+        },
+        {
+          "date": "2026-12-30",
+          "morning": "Tiada Hujan",
+          "afternoon": "Ribut petir di beberapa tempat",
+          "night": "Ribut petir di beberapa tempat",
+          "summary": "Ribut petir di beberapa tempat",
+          "summary_when": "Petang dan Malam",
           "min": 24,
           "max": 31
         }
@@ -4682,16 +4682,6 @@
       "type": "Ds",
       "id": "Ds080",
       "days": [
-        {
-          "date": "2026-12-23",
-          "morning": "Hujan di beberapa tempat",
-          "afternoon": "Ribut petir di beberapa tempat",
-          "night": "Ribut petir di beberapa tempat",
-          "summary": "Ribut petir di beberapa tempat",
-          "summary_when": "Sepanjang Hari",
-          "min": 24,
-          "max": 30
-        },
         {
           "date": "2026-12-24",
           "morning": "Hujan di kebanyakan tempat",
@@ -4744,11 +4734,21 @@
         },
         {
           "date": "2026-12-29",
-          "morning": "Hujan di kebanyakan tempat",
+          "morning": "Hujan di beberapa tempat",
           "afternoon": "Ribut petir di beberapa tempat",
-          "night": "Ribut petir di kebanyakan tempat",
+          "night": "Ribut petir di beberapa tempat",
           "summary": "Ribut petir di beberapa tempat",
           "summary_when": "Sepanjang Hari",
+          "min": 24,
+          "max": 30
+        },
+        {
+          "date": "2026-12-30",
+          "morning": "Tiada Hujan",
+          "afternoon": "Ribut petir di beberapa tempat",
+          "night": "Ribut petir di beberapa tempat",
+          "summary": "Ribut petir di beberapa tempat",
+          "summary_when": "Petang dan Malam",
           "min": 24,
           "max": 30
         }
@@ -4760,16 +4760,6 @@
       "id": "Ds061",
       "days": [
         {
-          "date": "2026-12-23",
-          "morning": "Ribut petir di beberapa tempat",
-          "afternoon": "Ribut petir di beberapa tempat",
-          "night": "Ribut petir di beberapa tempat",
-          "summary": "Ribut petir di beberapa tempat",
-          "summary_when": "Sepanjang Hari",
-          "min": 24,
-          "max": 32
-        },
-        {
           "date": "2026-12-24",
           "morning": "Tiada Hujan",
           "afternoon": "Ribut petir di beberapa tempat",
@@ -4797,17 +4787,17 @@
           "summary": "Ribut petir di beberapa tempat",
           "summary_when": "Petang dan Malam",
           "min": 24,
-          "max": 32
+          "max": 31
         },
         {
           "date": "2026-12-27",
-          "morning": "Tiada Hujan",
+          "morning": "Hujan di beberapa tempat",
           "afternoon": "Ribut petir di beberapa tempat",
           "night": "Ribut petir di beberapa tempat",
           "summary": "Ribut petir di beberapa tempat",
-          "summary_when": "Petang dan Malam",
+          "summary_when": "Sepanjang Hari",
           "min": 24,
-          "max": 32
+          "max": 31
         },
         {
           "date": "2026-12-28",
@@ -4817,15 +4807,25 @@
           "summary": "Ribut petir di beberapa tempat",
           "summary_when": "Sepanjang Hari",
           "min": 24,
-          "max": 32
+          "max": 31
         },
         {
           "date": "2026-12-29",
-          "morning": "Hujan di beberapa tempat",
+          "morning": "Tiada Hujan",
           "afternoon": "Ribut petir di beberapa tempat",
           "night": "Ribut petir di beberapa tempat",
           "summary": "Ribut petir di beberapa tempat",
-          "summary_when": "Sepanjang Hari",
+          "summary_when": "Petang dan Malam",
+          "min": 24,
+          "max": 32
+        },
+        {
+          "date": "2026-12-30",
+          "morning": "Tiada Hujan",
+          "afternoon": "Ribut petir di beberapa tempat",
+          "night": "Ribut petir di beberapa tempat",
+          "summary": "Ribut petir di beberapa tempat",
+          "summary_when": "Petang dan Malam",
           "min": 24,
           "max": 32
         }
@@ -4837,16 +4837,6 @@
       "id": "Ds053",
       "days": [
         {
-          "date": "2026-12-23",
-          "morning": "Hujan di beberapa tempat",
-          "afternoon": "Ribut petir di beberapa tempat",
-          "night": "Tiada Hujan",
-          "summary": "Ribut petir di beberapa tempat",
-          "summary_when": "Pagi dan Petang",
-          "min": 24,
-          "max": 30
-        },
-        {
           "date": "2026-12-24",
           "morning": "Hujan di beberapa tempat",
           "afternoon": "Ribut petir di beberapa tempat",
@@ -4874,7 +4864,7 @@
           "summary": "Ribut petir di kebanyakan tempat",
           "summary_when": "Sepanjang Hari",
           "min": 24,
-          "max": 30
+          "max": 31
         },
         {
           "date": "2026-12-27",
@@ -4884,7 +4874,7 @@
           "summary": "Ribut petir menyeluruh",
           "summary_when": "Sepanjang Hari",
           "min": 24,
-          "max": 30
+          "max": 31
         },
         {
           "date": "2026-12-28",
@@ -4894,15 +4884,25 @@
           "summary": "Ribut petir di beberapa tempat",
           "summary_when": "Sepanjang Hari",
           "min": 24,
-          "max": 30
+          "max": 31
         },
         {
           "date": "2026-12-29",
-          "morning": "Hujan di beberapa tempat",
+          "morning": "Tiada Hujan",
           "afternoon": "Ribut petir di beberapa tempat",
           "night": "Ribut petir di beberapa tempat",
           "summary": "Ribut petir di beberapa tempat",
-          "summary_when": "Sepanjang Hari",
+          "summary_when": "Petang dan Malam",
+          "min": 24,
+          "max": 30
+        },
+        {
+          "date": "2026-12-30",
+          "morning": "Tiada Hujan",
+          "afternoon": "Ribut petir di beberapa tempat",
+          "night": "Ribut petir di beberapa tempat",
+          "summary": "Ribut petir di beberapa tempat",
+          "summary_when": "Petang dan Malam",
           "min": 24,
           "max": 30
         }
@@ -4914,16 +4914,6 @@
       "id": "St007",
       "days": [
         {
-          "date": "2026-12-23",
-          "morning": "Ribut petir di beberapa tempat",
-          "afternoon": "Ribut petir di beberapa tempat",
-          "night": "Ribut petir di beberapa tempat",
-          "summary": "Ribut petir di beberapa tempat",
-          "summary_when": "Sepanjang Hari",
-          "min": 23,
-          "max": 32
-        },
-        {
           "date": "2026-12-24",
           "morning": "Hujan di beberapa tempat",
           "afternoon": "Ribut petir di beberapa tempat",
@@ -4951,7 +4941,7 @@
           "summary": "Ribut petir di kebanyakan tempat",
           "summary_when": "Sepanjang Hari",
           "min": 23,
-          "max": 32
+          "max": 31
         },
         {
           "date": "2026-12-27",
@@ -4961,7 +4951,7 @@
           "summary": "Ribut petir di kebanyakan tempat",
           "summary_when": "Sepanjang Hari",
           "min": 23,
-          "max": 32
+          "max": 31
         },
         {
           "date": "2026-12-28",
@@ -4971,15 +4961,25 @@
           "summary": "Ribut petir di beberapa tempat",
           "summary_when": "Sepanjang Hari",
           "min": 23,
-          "max": 32
+          "max": 31
         },
         {
           "date": "2026-12-29",
-          "morning": "Hujan di kebanyakan tempat",
+          "morning": "Hujan di beberapa tempat",
           "afternoon": "Ribut petir di beberapa tempat",
-          "night": "Ribut petir di kebanyakan tempat",
+          "night": "Ribut petir di beberapa tempat",
           "summary": "Ribut petir di beberapa tempat",
           "summary_when": "Sepanjang Hari",
+          "min": 23,
+          "max": 32
+        },
+        {
+          "date": "2026-12-30",
+          "morning": "Tiada Hujan",
+          "afternoon": "Ribut petir di beberapa tempat",
+          "night": "Ribut petir di beberapa tempat",
+          "summary": "Ribut petir di beberapa tempat",
+          "summary_when": "Petang dan Malam",
           "min": 23,
           "max": 32
         }
@@ -4990,16 +4990,6 @@
       "type": "Ds",
       "id": "Ds065",
       "days": [
-        {
-          "date": "2026-12-23",
-          "morning": "Hujan di kebanyakan tempat",
-          "afternoon": "Ribut petir di kebanyakan tempat",
-          "night": "Ribut petir di kebanyakan tempat",
-          "summary": "Ribut petir di kebanyakan tempat",
-          "summary_when": "Sepanjang Hari",
-          "min": 24,
-          "max": 30
-        },
         {
           "date": "2026-12-24",
           "morning": "Hujan di kebanyakan tempat",
@@ -5052,6 +5042,16 @@
         },
         {
           "date": "2026-12-29",
+          "morning": "Hujan di kebanyakan tempat",
+          "afternoon": "Ribut petir di kebanyakan tempat",
+          "night": "Ribut petir di kebanyakan tempat",
+          "summary": "Ribut petir di kebanyakan tempat",
+          "summary_when": "Sepanjang Hari",
+          "min": 24,
+          "max": 30
+        },
+        {
+          "date": "2026-12-30",
           "morning": "Hujan di kebanyakan tempat",
           "afternoon": "Ribut petir di kebanyakan tempat",
           "night": "Ribut petir di kebanyakan tempat",
@@ -5068,16 +5068,6 @@
       "id": "Tn089",
       "days": [
         {
-          "date": "2026-12-23",
-          "morning": "Hujan",
-          "afternoon": "Ribut petir",
-          "night": "Ribut petir",
-          "summary": "Ribut petir",
-          "summary_when": "Sepanjang Hari",
-          "min": 24,
-          "max": 30
-        },
-        {
           "date": "2026-12-24",
           "morning": "Hujan",
           "afternoon": "Ribut petir",
@@ -5129,6 +5119,16 @@
         },
         {
           "date": "2026-12-29",
+          "morning": "Hujan",
+          "afternoon": "Ribut petir",
+          "night": "Ribut petir",
+          "summary": "Ribut petir",
+          "summary_when": "Sepanjang Hari",
+          "min": 24,
+          "max": 30
+        },
+        {
+          "date": "2026-12-30",
           "morning": "Hujan",
           "afternoon": "Ribut petir",
           "night": "Ribut petir",
@@ -5145,16 +5145,6 @@
       "id": "Ds048",
       "days": [
         {
-          "date": "2026-12-23",
-          "morning": "Hujan di kebanyakan tempat",
-          "afternoon": "Ribut petir di kebanyakan tempat",
-          "night": "Ribut petir di kebanyakan tempat",
-          "summary": "Ribut petir di kebanyakan tempat",
-          "summary_when": "Sepanjang Hari",
-          "min": 24,
-          "max": 30
-        },
-        {
           "date": "2026-12-24",
           "morning": "Hujan di kebanyakan tempat",
           "afternoon": "Ribut petir di kebanyakan tempat",
@@ -5206,6 +5196,16 @@
         },
         {
           "date": "2026-12-29",
+          "morning": "Hujan di kebanyakan tempat",
+          "afternoon": "Ribut petir di kebanyakan tempat",
+          "night": "Ribut petir di kebanyakan tempat",
+          "summary": "Ribut petir di kebanyakan tempat",
+          "summary_when": "Sepanjang Hari",
+          "min": 24,
+          "max": 30
+        },
+        {
+          "date": "2026-12-30",
           "morning": "Hujan di kebanyakan tempat",
           "afternoon": "Ribut petir di kebanyakan tempat",
           "night": "Ribut petir di kebanyakan tempat",
@@ -5222,16 +5222,6 @@
       "id": "Ds037",
       "days": [
         {
-          "date": "2026-12-23",
-          "morning": "Hujan di kebanyakan tempat",
-          "afternoon": "Ribut petir di kebanyakan tempat",
-          "night": "Ribut petir di kebanyakan tempat",
-          "summary": "Ribut petir di kebanyakan tempat",
-          "summary_when": "Sepanjang Hari",
-          "min": 24,
-          "max": 30
-        },
-        {
           "date": "2026-12-24",
           "morning": "Hujan di kebanyakan tempat",
           "afternoon": "Ribut petir di kebanyakan tempat",
@@ -5283,6 +5273,16 @@
         },
         {
           "date": "2026-12-29",
+          "morning": "Hujan di kebanyakan tempat",
+          "afternoon": "Ribut petir di kebanyakan tempat",
+          "night": "Ribut petir di kebanyakan tempat",
+          "summary": "Ribut petir di kebanyakan tempat",
+          "summary_when": "Sepanjang Hari",
+          "min": 24,
+          "max": 30
+        },
+        {
+          "date": "2026-12-30",
           "morning": "Hujan di kebanyakan tempat",
           "afternoon": "Ribut petir di kebanyakan tempat",
           "night": "Ribut petir di kebanyakan tempat",
@@ -5299,16 +5299,6 @@
       "id": "Ds027",
       "days": [
         {
-          "date": "2026-12-23",
-          "morning": "Hujan di beberapa tempat",
-          "afternoon": "Ribut petir di beberapa tempat",
-          "night": "Ribut petir di beberapa tempat",
-          "summary": "Ribut petir di beberapa tempat",
-          "summary_when": "Sepanjang Hari",
-          "min": 24,
-          "max": 30
-        },
-        {
           "date": "2026-12-24",
           "morning": "Tiada Hujan",
           "afternoon": "Ribut petir di beberapa tempat",
@@ -5360,6 +5350,16 @@
         },
         {
           "date": "2026-12-29",
+          "morning": "Tiada Hujan",
+          "afternoon": "Ribut petir di beberapa tempat",
+          "night": "Ribut petir di beberapa tempat",
+          "summary": "Ribut petir di beberapa tempat",
+          "summary_when": "Petang dan Malam",
+          "min": 24,
+          "max": 30
+        },
+        {
+          "date": "2026-12-30",
           "morning": "Tiada Hujan",
           "afternoon": "Ribut petir di beberapa tempat",
           "night": "Ribut petir di beberapa tempat",
@@ -5376,16 +5376,6 @@
       "id": "Ds024",
       "days": [
         {
-          "date": "2026-12-23",
-          "morning": "Hujan di kebanyakan tempat",
-          "afternoon": "Ribut petir di kebanyakan tempat",
-          "night": "Ribut petir di kebanyakan tempat",
-          "summary": "Ribut petir di kebanyakan tempat",
-          "summary_when": "Sepanjang Hari",
-          "min": 24,
-          "max": 30
-        },
-        {
           "date": "2026-12-24",
           "morning": "Hujan di kebanyakan tempat",
           "afternoon": "Ribut petir di kebanyakan tempat",
@@ -5444,6 +5434,16 @@
           "summary_when": "Sepanjang Hari",
           "min": 24,
           "max": 30
+        },
+        {
+          "date": "2026-12-30",
+          "morning": "Hujan di kebanyakan tempat",
+          "afternoon": "Ribut petir di beberapa tempat",
+          "night": "Ribut petir di beberapa tempat",
+          "summary": "Ribut petir di beberapa tempat",
+          "summary_when": "Sepanjang Hari",
+          "min": 24,
+          "max": 30
         }
       ]
     },
@@ -5453,22 +5453,12 @@
       "id": "Ds552",
       "days": [
         {
-          "date": "2026-12-23",
-          "morning": "Berangin",
-          "afternoon": "Hujan di beberapa tempat",
-          "night": "Tiada Hujan",
-          "summary": "Hujan di beberapa tempat",
-          "summary_when": "Pagi dan Petang",
-          "min": 25,
-          "max": 34
-        },
-        {
           "date": "2026-12-24",
-          "morning": "Hujan di beberapa tempat",
-          "afternoon": "Hujan di beberapa tempat",
+          "morning": "Tiada Hujan",
+          "afternoon": "Tiada Hujan",
           "night": "Tiada Hujan",
-          "summary": "Hujan di beberapa tempat",
-          "summary_when": "Pagi dan Petang",
+          "summary": "Tiada Hujan",
+          "summary_when": "Sepanjang Hari",
           "min": 25,
           "max": 34
         },
@@ -5521,6 +5511,16 @@
           "summary_when": "Petang dan Malam",
           "min": 25,
           "max": 34
+        },
+        {
+          "date": "2026-12-30",
+          "morning": "Tiada Hujan",
+          "afternoon": "Hujan di beberapa tempat",
+          "night": "Tiada Hujan",
+          "summary": "Hujan di beberapa tempat",
+          "summary_when": "Petang",
+          "min": 25,
+          "max": 34
         }
       ]
     },
@@ -5530,22 +5530,12 @@
       "id": "Ds565",
       "days": [
         {
-          "date": "2026-12-23",
-          "morning": "Berangin",
+          "date": "2026-12-24",
+          "morning": "Tiada Hujan",
           "afternoon": "Berangin",
           "night": "Tiada Hujan",
           "summary": "Berangin",
-          "summary_when": "Pagi dan Petang",
-          "min": 25,
-          "max": 32
-        },
-        {
-          "date": "2026-12-24",
-          "morning": "Hujan di beberapa tempat",
-          "afternoon": "Berangin",
-          "night": "Tiada Hujan",
-          "summary": "Hujan di beberapa tempat",
-          "summary_when": "Pagi dan Petang",
+          "summary_when": "Petang",
           "min": 25,
           "max": 32
         },
@@ -5598,6 +5588,16 @@
           "summary_when": "Sepanjang Hari",
           "min": 25,
           "max": 32
+        },
+        {
+          "date": "2026-12-30",
+          "morning": "Hujan di beberapa tempat",
+          "afternoon": "Hujan di beberapa tempat",
+          "night": "Tiada Hujan",
+          "summary": "Hujan di beberapa tempat",
+          "summary_when": "Pagi dan Petang",
+          "min": 25,
+          "max": 32
         }
       ]
     },
@@ -5606,16 +5606,6 @@
       "type": "Ds",
       "id": "Ds554",
       "days": [
-        {
-          "date": "2026-12-23",
-          "morning": "Tiada Hujan",
-          "afternoon": "Tiada Hujan",
-          "night": "Tiada Hujan",
-          "summary": "Tiada Hujan",
-          "summary_when": "Sepanjang Hari",
-          "min": 25,
-          "max": 34
-        },
         {
           "date": "2026-12-24",
           "morning": "Tiada Hujan",
@@ -5675,6 +5665,16 @@
           "summary_when": "Sepanjang Hari",
           "min": 25,
           "max": 34
+        },
+        {
+          "date": "2026-12-30",
+          "morning": "Tiada Hujan",
+          "afternoon": "Tiada Hujan",
+          "night": "Tiada Hujan",
+          "summary": "Tiada Hujan",
+          "summary_when": "Sepanjang Hari",
+          "min": 25,
+          "max": 34
         }
       ]
     },
@@ -5684,22 +5684,12 @@
       "id": "St502",
       "days": [
         {
-          "date": "2026-12-23",
-          "morning": "Berangin",
-          "afternoon": "Hujan di beberapa tempat",
-          "night": "Hujan di beberapa tempat di kawasan pedalaman",
-          "summary": "Hujan di beberapa tempat",
-          "summary_when": "Sepanjang Hari",
-          "min": 23,
-          "max": 35
-        },
-        {
           "date": "2026-12-24",
-          "morning": "Hujan di beberapa tempat",
-          "afternoon": "Hujan di beberapa tempat",
+          "morning": "Tiada Hujan",
+          "afternoon": "Hujan di beberapa tempat di kawasan pedalaman",
           "night": "Hujan di beberapa tempat di kawasan pedalaman",
-          "summary": "Hujan di beberapa tempat",
-          "summary_when": "Sepanjang Hari",
+          "summary": "Hujan di beberapa tempat di kawasan pedalaman",
+          "summary_when": "Petang dan Malam",
           "min": 23,
           "max": 35
         },
@@ -5752,6 +5742,16 @@
           "summary_when": "Sepanjang Hari",
           "min": 23,
           "max": 35
+        },
+        {
+          "date": "2026-12-30",
+          "morning": "Hujan di beberapa tempat",
+          "afternoon": "Hujan di beberapa tempat",
+          "night": "Hujan di beberapa tempat",
+          "summary": "Hujan di beberapa tempat",
+          "summary_when": "Sepanjang Hari",
+          "min": 23,
+          "max": 35
         }
       ]
     },
@@ -5760,16 +5760,6 @@
       "type": "Ds",
       "id": "Ds547",
       "days": [
-        {
-          "date": "2026-12-23",
-          "morning": "Tiada Hujan",
-          "afternoon": "Hujan di beberapa tempat",
-          "night": "Tiada Hujan",
-          "summary": "Hujan di beberapa tempat",
-          "summary_when": "Petang",
-          "min": 23,
-          "max": 33
-        },
         {
           "date": "2026-12-24",
           "morning": "Tiada Hujan",
@@ -5829,6 +5819,16 @@
           "summary_when": "Petang",
           "min": 23,
           "max": 33
+        },
+        {
+          "date": "2026-12-30",
+          "morning": "Tiada Hujan",
+          "afternoon": "Hujan di beberapa tempat",
+          "night": "Tiada Hujan",
+          "summary": "Hujan di beberapa tempat",
+          "summary_when": "Petang",
+          "min": 23,
+          "max": 33
         }
       ]
     },
@@ -5837,16 +5837,6 @@
       "type": "Ds",
       "id": "Ds578",
       "days": [
-        {
-          "date": "2026-12-23",
-          "morning": "Tiada Hujan",
-          "afternoon": "Tiada Hujan",
-          "night": "Tiada Hujan",
-          "summary": "Tiada Hujan",
-          "summary_when": "Sepanjang Hari",
-          "min": 26,
-          "max": 32
-        },
         {
           "date": "2026-12-24",
           "morning": "Tiada Hujan",
@@ -5906,6 +5896,16 @@
           "summary_when": "Sepanjang Hari",
           "min": 26,
           "max": 32
+        },
+        {
+          "date": "2026-12-30",
+          "morning": "Tiada Hujan",
+          "afternoon": "Tiada Hujan",
+          "night": "Hujan di kebanyakan tempat",
+          "summary": "Hujan di kebanyakan tempat",
+          "summary_when": "Malam",
+          "min": 26,
+          "max": 32
         }
       ]
     },
@@ -5914,16 +5914,6 @@
       "type": "Ds",
       "id": "Ds539",
       "days": [
-        {
-          "date": "2026-12-23",
-          "morning": "Tiada Hujan",
-          "afternoon": "Ribut petir di beberapa tempat",
-          "night": "Hujan di beberapa tempat",
-          "summary": "Ribut petir di beberapa tempat",
-          "summary_when": "Petang dan Malam",
-          "min": 24,
-          "max": 34
-        },
         {
           "date": "2026-12-24",
           "morning": "Hujan di beberapa tempat",
@@ -5983,6 +5973,16 @@
           "summary_when": "Sepanjang Hari",
           "min": 24,
           "max": 34
+        },
+        {
+          "date": "2026-12-30",
+          "morning": "Hujan di beberapa tempat",
+          "afternoon": "Ribut petir di beberapa tempat",
+          "night": "Hujan di beberapa tempat",
+          "summary": "Ribut petir di beberapa tempat",
+          "summary_when": "Sepanjang Hari",
+          "min": 24,
+          "max": 34
         }
       ]
     },
@@ -5992,18 +5992,8 @@
       "id": "St501",
       "days": [
         {
-          "date": "2026-12-23",
-          "morning": "Hujan di beberapa tempat",
-          "afternoon": "Ribut petir di beberapa tempat",
-          "night": "Hujan di beberapa tempat di kawasan pedalaman",
-          "summary": "Ribut petir di beberapa tempat",
-          "summary_when": "Sepanjang Hari",
-          "min": 24,
-          "max": 34
-        },
-        {
           "date": "2026-12-24",
-          "morning": "Ribut petir di beberapa tempat di kawasan pedalaman",
+          "morning": "Hujan di beberapa tempat",
           "afternoon": "Ribut petir di beberapa tempat di kawasan pedalaman",
           "night": "Hujan di beberapa tempat",
           "summary": "Ribut petir di beberapa tempat di kawasan pedalaman",
@@ -6060,6 +6050,16 @@
           "summary_when": "Sepanjang Hari",
           "min": 24,
           "max": 34
+        },
+        {
+          "date": "2026-12-30",
+          "morning": "Hujan di beberapa tempat",
+          "afternoon": "Ribut petir di beberapa tempat di kawasan pedalaman",
+          "night": "Hujan di beberapa tempat",
+          "summary": "Ribut petir di beberapa tempat di kawasan pedalaman",
+          "summary_when": "Sepanjang Hari",
+          "min": 24,
+          "max": 34
         }
       ]
     },
@@ -6068,16 +6068,6 @@
       "type": "Ds",
       "id": "Ds537",
       "days": [
-        {
-          "date": "2026-12-23",
-          "morning": "Hujan di beberapa tempat",
-          "afternoon": "Ribut petir di beberapa tempat",
-          "night": "Tiada Hujan",
-          "summary": "Ribut petir di beberapa tempat",
-          "summary_when": "Pagi dan Petang",
-          "min": 24,
-          "max": 34
-        },
         {
           "date": "2026-12-24",
           "morning": "Hujan di beberapa tempat",
@@ -6137,6 +6127,16 @@
           "summary_when": "Sepanjang Hari",
           "min": 24,
           "max": 34
+        },
+        {
+          "date": "2026-12-30",
+          "morning": "Hujan di beberapa tempat",
+          "afternoon": "Ribut petir di beberapa tempat",
+          "night": "Hujan di beberapa tempat",
+          "summary": "Ribut petir di beberapa tempat",
+          "summary_when": "Sepanjang Hari",
+          "min": 24,
+          "max": 34
         }
       ]
     },
@@ -6145,16 +6145,6 @@
       "type": "Ds",
       "id": "Ds531",
       "days": [
-        {
-          "date": "2026-12-23",
-          "morning": "Tiada Hujan",
-          "afternoon": "Ribut petir di beberapa tempat",
-          "night": "Hujan di beberapa tempat",
-          "summary": "Ribut petir di beberapa tempat",
-          "summary_when": "Petang dan Malam",
-          "min": 24,
-          "max": 34
-        },
         {
           "date": "2026-12-24",
           "morning": "Hujan di beberapa tempat",
@@ -6207,6 +6197,16 @@
         },
         {
           "date": "2026-12-29",
+          "morning": "Hujan di beberapa tempat",
+          "afternoon": "Ribut petir di beberapa tempat",
+          "night": "Hujan di beberapa tempat",
+          "summary": "Ribut petir di beberapa tempat",
+          "summary_when": "Sepanjang Hari",
+          "min": 24,
+          "max": 34
+        },
+        {
+          "date": "2026-12-30",
           "morning": "Hujan di beberapa tempat",
           "afternoon": "Ribut petir di beberapa tempat",
           "night": "Hujan di beberapa tempat",
@@ -6223,18 +6223,8 @@
       "id": "Ds527",
       "days": [
         {
-          "date": "2026-12-23",
-          "morning": "Tiada Hujan",
-          "afternoon": "Ribut petir di beberapa tempat",
-          "night": "Ribut petir di beberapa tempat",
-          "summary": "Ribut petir di beberapa tempat",
-          "summary_when": "Petang dan Malam",
-          "min": 24,
-          "max": 34
-        },
-        {
           "date": "2026-12-24",
-          "morning": "Ribut petir di beberapa tempat",
+          "morning": "Hujan di beberapa tempat",
           "afternoon": "Ribut petir di beberapa tempat",
           "night": "Hujan di beberapa tempat",
           "summary": "Ribut petir di beberapa tempat",
@@ -6284,6 +6274,16 @@
         },
         {
           "date": "2026-12-29",
+          "morning": "Hujan di beberapa tempat",
+          "afternoon": "Ribut petir di beberapa tempat",
+          "night": "Hujan di beberapa tempat",
+          "summary": "Ribut petir di beberapa tempat",
+          "summary_when": "Sepanjang Hari",
+          "min": 24,
+          "max": 34
+        },
+        {
+          "date": "2026-12-30",
           "morning": "Hujan di beberapa tempat",
           "afternoon": "Ribut petir di beberapa tempat",
           "night": "Hujan di beberapa tempat",
@@ -6300,18 +6300,8 @@
       "id": "Ds528",
       "days": [
         {
-          "date": "2026-12-23",
-          "morning": "Tiada Hujan",
-          "afternoon": "Tiada Hujan",
-          "night": "Ribut petir di beberapa tempat",
-          "summary": "Ribut petir di beberapa tempat",
-          "summary_when": "Malam",
-          "min": 24,
-          "max": 34
-        },
-        {
           "date": "2026-12-24",
-          "morning": "Ribut petir di beberapa tempat",
+          "morning": "Hujan di beberapa tempat",
           "afternoon": "Ribut petir di beberapa tempat",
           "night": "Hujan di beberapa tempat",
           "summary": "Ribut petir di beberapa tempat",
@@ -6361,6 +6351,16 @@
         },
         {
           "date": "2026-12-29",
+          "morning": "Hujan di beberapa tempat",
+          "afternoon": "Ribut petir di beberapa tempat",
+          "night": "Hujan di beberapa tempat",
+          "summary": "Ribut petir di beberapa tempat",
+          "summary_when": "Sepanjang Hari",
+          "min": 24,
+          "max": 34
+        },
+        {
+          "date": "2026-12-30",
           "morning": "Hujan di beberapa tempat",
           "afternoon": "Ribut petir di beberapa tempat",
           "night": "Hujan di beberapa tempat",
@@ -6377,18 +6377,8 @@
       "id": "Ds521",
       "days": [
         {
-          "date": "2026-12-23",
-          "morning": "Tiada Hujan",
-          "afternoon": "Ribut petir di beberapa tempat",
-          "night": "Ribut petir di beberapa tempat",
-          "summary": "Ribut petir di beberapa tempat",
-          "summary_when": "Petang dan Malam",
-          "min": 24,
-          "max": 34
-        },
-        {
           "date": "2026-12-24",
-          "morning": "Ribut petir di beberapa tempat",
+          "morning": "Hujan di beberapa tempat",
           "afternoon": "Ribut petir di beberapa tempat",
           "night": "Hujan di beberapa tempat",
           "summary": "Ribut petir di beberapa tempat",
@@ -6438,6 +6428,16 @@
         },
         {
           "date": "2026-12-29",
+          "morning": "Hujan di beberapa tempat",
+          "afternoon": "Ribut petir di beberapa tempat",
+          "night": "Hujan di beberapa tempat",
+          "summary": "Ribut petir di beberapa tempat",
+          "summary_when": "Sepanjang Hari",
+          "min": 24,
+          "max": 34
+        },
+        {
+          "date": "2026-12-30",
           "morning": "Hujan di beberapa tempat",
           "afternoon": "Ribut petir di beberapa tempat",
           "night": "Hujan di beberapa tempat",
@@ -6454,16 +6454,6 @@
       "id": "Ds516",
       "days": [
         {
-          "date": "2026-12-23",
-          "morning": "Tiada Hujan",
-          "afternoon": "Tiada Hujan",
-          "night": "Hujan di beberapa tempat",
-          "summary": "Hujan di beberapa tempat",
-          "summary_when": "Malam",
-          "min": 24,
-          "max": 34
-        },
-        {
           "date": "2026-12-24",
           "morning": "Hujan di beberapa tempat",
           "afternoon": "Ribut petir di beberapa tempat",
@@ -6515,6 +6505,16 @@
         },
         {
           "date": "2026-12-29",
+          "morning": "Hujan di beberapa tempat",
+          "afternoon": "Ribut petir di beberapa tempat",
+          "night": "Hujan di beberapa tempat",
+          "summary": "Ribut petir di beberapa tempat",
+          "summary_when": "Sepanjang Hari",
+          "min": 24,
+          "max": 34
+        },
+        {
+          "date": "2026-12-30",
           "morning": "Hujan di beberapa tempat",
           "afternoon": "Ribut petir di beberapa tempat",
           "night": "Hujan di beberapa tempat",
@@ -6531,16 +6531,6 @@
       "id": "Ds509",
       "days": [
         {
-          "date": "2026-12-23",
-          "morning": "Tiada Hujan",
-          "afternoon": "Tiada Hujan",
-          "night": "Tiada Hujan",
-          "summary": "Tiada Hujan",
-          "summary_when": "Sepanjang Hari",
-          "min": 24,
-          "max": 34
-        },
-        {
           "date": "2026-12-24",
           "morning": "Tiada Hujan",
           "afternoon": "Ribut petir di beberapa tempat",
@@ -6592,6 +6582,16 @@
         },
         {
           "date": "2026-12-29",
+          "morning": "Tiada Hujan",
+          "afternoon": "Ribut petir di beberapa tempat",
+          "night": "Hujan di beberapa tempat",
+          "summary": "Ribut petir di beberapa tempat",
+          "summary_when": "Petang dan Malam",
+          "min": 24,
+          "max": 34
+        },
+        {
+          "date": "2026-12-30",
           "morning": "Tiada Hujan",
           "afternoon": "Ribut petir di beberapa tempat",
           "night": "Hujan di beberapa tempat",
@@ -6608,16 +6608,6 @@
       "id": "Ds506",
       "days": [
         {
-          "date": "2026-12-23",
-          "morning": "Tiada Hujan",
-          "afternoon": "Ribut petir di beberapa tempat",
-          "night": "Tiada Hujan",
-          "summary": "Ribut petir di beberapa tempat",
-          "summary_when": "Petang",
-          "min": 24,
-          "max": 34
-        },
-        {
           "date": "2026-12-24",
           "morning": "Tiada Hujan",
           "afternoon": "Ribut petir di beberapa tempat",
@@ -6669,6 +6659,16 @@
         },
         {
           "date": "2026-12-29",
+          "morning": "Hujan di beberapa tempat",
+          "afternoon": "Ribut petir di beberapa tempat",
+          "night": "Hujan di beberapa tempat",
+          "summary": "Ribut petir di beberapa tempat",
+          "summary_when": "Sepanjang Hari",
+          "min": 24,
+          "max": 34
+        },
+        {
+          "date": "2026-12-30",
           "morning": "Hujan di beberapa tempat",
           "afternoon": "Ribut petir di beberapa tempat",
           "night": "Hujan di beberapa tempat",
@@ -6685,16 +6685,6 @@
       "id": "Ds504",
       "days": [
         {
-          "date": "2026-12-23",
-          "morning": "Tiada Hujan",
-          "afternoon": "Ribut petir di beberapa tempat",
-          "night": "Tiada Hujan",
-          "summary": "Ribut petir di beberapa tempat",
-          "summary_when": "Petang",
-          "min": 24,
-          "max": 34
-        },
-        {
           "date": "2026-12-24",
           "morning": "Tiada Hujan",
           "afternoon": "Ribut petir di beberapa tempat",
@@ -6753,6 +6743,16 @@
           "summary_when": "Sepanjang Hari",
           "min": 24,
           "max": 34
+        },
+        {
+          "date": "2026-12-30",
+          "morning": "Hujan di beberapa tempat",
+          "afternoon": "Ribut petir di beberapa tempat",
+          "night": "Hujan di beberapa tempat",
+          "summary": "Ribut petir di beberapa tempat",
+          "summary_when": "Sepanjang Hari",
+          "min": 24,
+          "max": 34
         }
       ]
     },
@@ -6762,22 +6762,12 @@
       "id": "Ds081",
       "days": [
         {
-          "date": "2026-12-23",
-          "morning": "Ribut petir di beberapa tempat",
-          "afternoon": "Ribut petir di beberapa tempat",
-          "night": "Tiada Hujan",
-          "summary": "Ribut petir di beberapa tempat",
-          "summary_when": "Pagi dan Petang",
-          "min": 24,
-          "max": 33
-        },
-        {
           "date": "2026-12-24",
           "morning": "Tiada Hujan",
           "afternoon": "Ribut petir di beberapa tempat",
-          "night": "Tiada Hujan",
+          "night": "Ribut petir di kebanyakan tempat",
           "summary": "Ribut petir di beberapa tempat",
-          "summary_when": "Petang",
+          "summary_when": "Petang dan Malam",
           "min": 24,
           "max": 33
         },
@@ -6813,21 +6803,31 @@
         },
         {
           "date": "2026-12-28",
-          "morning": "Hujan di kebanyakan tempat",
+          "morning": "Tiada Hujan",
           "afternoon": "Ribut petir di beberapa tempat",
           "night": "Tiada Hujan",
           "summary": "Ribut petir di beberapa tempat",
-          "summary_when": "Pagi dan Petang",
+          "summary_when": "Petang",
           "min": 24,
           "max": 33
         },
         {
           "date": "2026-12-29",
-          "morning": "Hujan di kebanyakan tempat",
+          "morning": "Tiada Hujan",
           "afternoon": "Ribut petir di beberapa tempat",
           "night": "Tiada Hujan",
           "summary": "Ribut petir di beberapa tempat",
-          "summary_when": "Pagi dan Petang",
+          "summary_when": "Petang",
+          "min": 24,
+          "max": 33
+        },
+        {
+          "date": "2026-12-30",
+          "morning": "Tiada Hujan",
+          "afternoon": "Ribut petir di beberapa tempat",
+          "night": "Tiada Hujan",
+          "summary": "Ribut petir di beberapa tempat",
+          "summary_when": "Petang",
           "min": 24,
           "max": 33
         }
@@ -6838,16 +6838,6 @@
       "type": "St",
       "id": "St008",
       "days": [
-        {
-          "date": "2026-12-23",
-          "morning": "Hujan di beberapa tempat di kawasan pedalaman",
-          "afternoon": "Ribut petir di beberapa tempat di kawasan pedalaman",
-          "night": "Hujan di beberapa tempat",
-          "summary": "Ribut petir di beberapa tempat di kawasan pedalaman",
-          "summary_when": "Sepanjang Hari",
-          "min": 24,
-          "max": 33
-        },
         {
           "date": "2026-12-24",
           "morning": "Tiada Hujan",
@@ -6900,6 +6890,16 @@
         },
         {
           "date": "2026-12-29",
+          "morning": "Hujan di beberapa tempat di kawasan pantai",
+          "afternoon": "Ribut petir di beberapa tempat",
+          "night": "Hujan di beberapa tempat",
+          "summary": "Ribut petir di beberapa tempat",
+          "summary_when": "Sepanjang Hari",
+          "min": 24,
+          "max": 33
+        },
+        {
+          "date": "2026-12-30",
           "morning": "Hujan di beberapa tempat di kawasan pantai",
           "afternoon": "Ribut petir di beberapa tempat",
           "night": "Hujan di beberapa tempat",
